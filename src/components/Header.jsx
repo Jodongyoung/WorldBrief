@@ -82,7 +82,7 @@ export default function Header({ filter, onFilter, conflicts, onSelect }) {
     <header className="topbar glass">
       <div className="brand">
         <span className="brand-mark" aria-hidden="true" />
-        <h1>GlobalSignal</h1>
+        <h1>WorldBrief</h1>
         <p>실시간 글로벌 분쟁·안보 상황판</p>
       </div>
 
