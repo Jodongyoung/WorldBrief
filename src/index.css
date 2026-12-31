@@ -1282,3 +1282,167 @@ button.timeline-pin[aria-pressed='true'] {
   }
 }
 
+
+/* ── 타격 타임라인 리플레이 ── */
+/* 상태 바(.map-controls)에서 한 줄을 통째로 차지해 그 바로 위에 놓인다 */
+.replay-slot {
+  flex: 0 0 100%;
+  pointer-events: none;
+}
+
+.replay {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  width: fit-content;
+  padding: 6px 8px;
+  border-radius: 10px;
+  pointer-events: auto;
+}
+
+.replay[data-active] {
+  width: min(760px, 100%);
+  box-sizing: border-box;
+}
+
+.replay button {
+  padding: 4px 11px;
+  font-size: 12px;
+  color: var(--ink-soft);
+  white-space: nowrap;
+  background: none;
+  border: 0;
+  border-radius: 999px;
+}
+
+.replay-mode {
+  display: flex;
+  gap: 2px;
+  padding: 2px;
+  background: rgba(148, 163, 184, 0.08);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+
+.replay-mode button[aria-pressed='true'] {
+  font-weight: 600;
+  color: var(--ink);
+  background: rgba(148, 163, 184, 0.22);
+}
+
+.replay button.replay-play,
+.replay button.replay-speed {
+  min-width: 68px;
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+
+.replay button.replay-speed {
+  font-variant-numeric: tabular-nums;
+}
+
+.replay select {
+  flex: 1 1 160px;
+  min-width: 0;
+  padding: 3px 8px;
+  font: inherit;
+  font-size: 12px;
+  color: var(--ink);
+  color-scheme: dark;
+  background: #0f172a;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.briefing-replay {
+  margin-top: 12px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink);
+  background: color-mix(in srgb, var(--status) 16%, transparent);
+  border: 1px solid color-mix(in srgb, var(--status) 45%, transparent);
+  border-radius: 999px;
+}
+
+.briefing-replay:hover {
+  background: color-mix(in srgb, var(--status) 28%, transparent);
+}
+
+.replay button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.replay input[type='range'] {
+  flex: 1 1 100%;
+  min-width: 0;
+  margin: 0;
+  accent-color: var(--ongoing);
+}
+
+.replay-now {
+  flex: 1 1 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+  padding: 0 4px;
+  font-size: 12px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+
+.replay-now time {
+  flex-shrink: 0;
+  color: var(--ink-soft);
+}
+
+/* 긴 사건 문구는 줄을 바꾸고, 세 줄을 넘을 때만 줄인다 */
+.replay-now span {
+  display: -webkit-box;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.replay-now small {
+  flex-shrink: 0;
+  color: var(--ink-faint);
+}
+
+/* 새로 더해진 사건 위치의 파동. 위치는 MapLibre가 transform으로 잡으므로 움직임은 ::before·::after에 준다 */
+.replay-pulse {
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+}
+
+.replay-pulse::before,
+.replay-pulse::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 10px var(--ongoing);
+  animation: pulse 1.2s cubic-bezier(0.2, 0.6, 0.4, 1) infinite both;
+}
+
+.replay-pulse::after {
+  animation-delay: 0.6s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .replay-pulse::before,
+  .replay-pulse::after {
+    animation: none;
+  }
+}

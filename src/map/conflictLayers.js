@@ -419,6 +419,12 @@ export function setConflicts(map, conflicts) {
   map.getSource(STRIKES).setData(strikes)
 }
 
+/** 리플레이 화면: 축소해도 타격 지점이 보이고, 지점 이름을 가리는 분쟁 이름은 숨긴다 (분쟁 이름은 리플레이 바에 나온다) */
+export function setReplayLayers(map, on) {
+  for (const layer of STRIKE_LAYERS) map.setLayerZoomRange(layer, on ? 0 : STRIKE_ZOOM, 24)
+  map.setLayoutProperty('conflict-label', 'visibility', on ? 'none' : 'visible')
+}
+
 export const setHovered = (map, id) => map.setFilter('conflict-hover', only(id))
 export const setSelected = (map, id) => map.setFilter('conflict-selected', only(id))
 /** 브리핑에서 고른 사건·시설(eventKey·facilityKey)의 지점을 강조한다. null이면 강조를 푼다 */

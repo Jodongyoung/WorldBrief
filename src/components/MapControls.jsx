@@ -8,9 +8,10 @@ function formatStamp(iso) {
 }
 
 /** 지도 왼쪽 아래: 지구본 전체 보기 버튼, 마커 범례, 위성지도·전황 갱신일 */
-export default function MapControls({ onReset, updatedAt }) {
+export default function MapControls({ onReset, updatedAt, children }) {
   return (
     <div className="map-controls">
+      {children}
       <button type="button" className="reset-button glass" onClick={onReset}>
         <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
           <circle cx="12" cy="12" r="9" />

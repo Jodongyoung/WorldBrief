@@ -149,7 +149,7 @@ function formatLoss(amountUsd) {
 }
 
 /** 오른쪽 브리핑 패널: 고른 분쟁의 상세 */
-export default function BriefingPanel({ conflict, activeKey, onLocate, onClose }) {
+export default function BriefingPanel({ conflict, activeKey, onLocate, onReplay, onClose }) {
   const freshFacilities = conflict.destroyedFacilities.filter((facility) => facility.fresh).length
   const status = STATUS[conflict.status]
   // 고른 사건·시설(지도의 원을 눌렀을 때 포함)이 목록에서 보이게 스크롤한다
@@ -182,6 +182,11 @@ export default function BriefingPanel({ conflict, activeKey, onLocate, onClose }
           {conflict.status === 'ongoing' ? <b className="period-live">진행 중</b> : endLabel}
           <span>{duration(conflict.startDate, conflict.endDate)}</span>
         </p>
+        {conflict.timeline?.some((event) => event.coords) && (
+          <button type="button" className="briefing-replay" onClick={onReplay}>
+            ▶ 이 분쟁 리플레이
+          </button>
+        )}
       </header>
 
       <div className="briefing-body" ref={body}>

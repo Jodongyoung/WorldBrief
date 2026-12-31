@@ -11,6 +11,7 @@ import {
   setConflicts,
   setHovered,
   setSelected,
+  setReplayLayers,
   setupConflictLayers,
 } from './conflictLayers.js'
 
@@ -21,6 +22,7 @@ const HOME_CENTER = [42, 26] // 처음 보이는 지구본의 중심 (경도, �
 const FLIGHT_MS = 3000 // 시연에서 회전과 확대가 눈에 따라오는 길이
 // 천천히 출발해 천천히 멈춘다 (easeInOutCubic)
 const flightEasing = (t) => (t < 0.5 ? 4 * t ** 3 : 1 - (-2 * t + 2) ** 3 / 2)
+const REPLAY_ZOOM = 4.5 // 주변 나라가 함께 보여 어디인지 알 수 있는 배율
 const FOCUS_MAX_ZOOM = 6 // 작은 나라도 이보다 더 확대하지 않는다
 const FOCUS_PITCH = 30
 const SATELLITE_NOTICE =
@@ -60,7 +62,7 @@ function createMarker({ id, name, status }) {
  * 위성사진 지구본 위에 분쟁 국가를 상태별 색으로 칠한다.
  * 화면 전체에 고정돼 있어 패널이 열리고 닫혀도 지도 크기와 위치가 바뀌지 않는다.
  */
-export default function MapView({ ref, conflicts, selectedId, strikeKey, onSelect, onStrike }) {
+export default function MapView({ ref, conflicts, focusable, replay, replayEvent, replayRun, replayFlightMs, selectedId, strikeKey, onSelect, onStrike }) {
   const container = useRef(null)
   const mapRef = useRef(null)
   const [ready, setReady] = useState(false)
@@ -68,7 +70,7 @@ export default function MapView({ ref, conflicts, selectedId, strikeKey, onSelec
   // 마커의 클릭 처리기는 만들 때 한 번만 붙이므로 최신 값은 여기서 읽는다
   const latest = useRef({})
   useEffect(() => {
-    latest.current = { onSelect, onStrike, conflicts }
+    latest.current = { onSelect, onStrike, focusable, replayEvent, replayFlightMs }
   })
 
   useEffect(() => {
@@ -185,7 +187,7 @@ export default function MapView({ ref, conflicts, selectedId, strikeKey, onSelec
     // 고른 지역이 패널에 가리지 않는 영역 가운데에 오게 한다
     focus: (id, { left = 0, right = 0 } = {}) => {
       const map = mapRef.current
-      const conflict = latest.current.conflicts.find((item) => item.id === id)
+      const conflict = latest.current.focusable.find((item) => item.id === id)
       if (!map || !conflict) return
       const narrow = window.innerWidth < NARROW
       const padding = narrow
@@ -209,7 +211,8 @@ export default function MapView({ ref, conflicts, selectedId, strikeKey, onSelec
   useEffect(() => {
     if (!ready) return
     setConflicts(mapRef.current, conflicts)
-    const markers = conflicts.map((conflict) => {
+    // 리플레이에서는 분쟁 대표 점 대신 사건 핀만 보여 준다
+    const markers = (replay ? [] : conflicts).map((conflict) => {
       const element = createMarker(conflict)
       element.addEventListener('click', (event) => {
         event.stopPropagation()
@@ -220,7 +223,11 @@ export default function MapView({ ref, conflicts, selectedId, strikeKey, onSelec
         .addTo(mapRef.current)
     })
     return () => markers.forEach((marker) => marker.remove())
-  }, [ready, conflicts])
+  }, [ready, conflicts, replay])
+
+  useEffect(() => {
+    if (ready) setReplayLayers(mapRef.current, replay)
+  }, [ready, replay])
 
   useEffect(() => {
     if (!ready) return
@@ -240,6 +247,28 @@ export default function MapView({ ref, conflicts, selectedId, strikeKey, onSelec
     if (ready && hadSelection.current && !selectedId) level(mapRef.current)
     hadSelection.current = Boolean(selectedId)
   }, [ready, selectedId])
+
+  // 리플레이의 새 사건: 그 자리에 파동을 띄우고 카메라를 옮긴다
+  const eventKeyNow = replayEvent?.key
+  useEffect(() => {
+    if (!ready || !eventKeyNow) return undefined
+    const map = mapRef.current
+    const { coords } = latest.current.replayEvent
+    const element = document.createElement('div')
+    element.className = 'replay-pulse'
+    const marker = new Marker({ element, opacity: '1', opacityWhenCovered: '0' }).setLngLat(coords).addTo(map)
+    map.flyTo({
+      center: coords,
+      zoom: REPLAY_ZOOM,
+      pitch: 0,
+      bearing: 0,
+      padding: NO_PADDING,
+      offset: [0, window.innerWidth < NARROW ? -40 : 0],
+      duration: latest.current.replayFlightMs,
+      easing: flightEasing,
+    })
+    return () => marker.remove()
+  }, [ready, eventKeyNow, replayRun])
 
   return (
     <>
