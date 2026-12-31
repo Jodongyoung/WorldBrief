@@ -1446,3 +1446,143 @@ button.timeline-pin[aria-pressed='true'] {
     animation: none;
   }
 }
+
+/* ── 브리핑: 한국 영향 비교 ── */
+.briefing .korea-impact h3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.impact-level {
+  --tone: #94a3b8;
+  padding: 3px 10px;
+  font-size: 11px;
+  letter-spacing: 0;
+  color: var(--tone);
+  background: color-mix(in srgb, var(--tone) 16%, transparent);
+  border: 1px solid color-mix(in srgb, var(--tone) 50%, transparent);
+  border-radius: 999px;
+}
+
+.impact-level[data-level='HIGH'] {
+  --tone: #f87171;
+}
+
+.impact-level[data-level='MEDIUM'] {
+  --tone: #fbbf24;
+}
+
+/* 칸이 하나뿐이면 한 줄을 다 쓴다 */
+.impact-metrics {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 8px;
+}
+
+.impact-metrics > div {
+  padding: 9px 11px;
+  background: rgba(148, 163, 184, 0.08);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.impact-metrics h4 {
+  margin-bottom: 5px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-faint);
+}
+
+.impact-metrics dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: baseline;
+  gap: 2px 8px;
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.impact-metrics dt {
+  font-size: 11px;
+  color: var(--ink-faint);
+}
+
+.impact-metrics dd {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.impact-metrics p {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.55;
+  word-break: keep-all;
+}
+
+/* 정량 지표: 값이 눈에 먼저 들어오게 크게, 설명은 위에 작게 */
+.impact-indicators {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 6px;
+  margin: 8px 0 0;
+}
+
+.impact-indicators > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 4px;
+  padding: 8px;
+  text-align: center;
+  background: rgba(248, 113, 113, 0.08);
+  border: 1px solid rgba(248, 113, 113, 0.28);
+  border-radius: 8px;
+}
+
+.impact-indicators dt {
+  font-size: 10px;
+  line-height: 1.4;
+  color: var(--ink-soft);
+  word-break: keep-all;
+}
+
+.impact-indicators dd {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.impact-sectors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 0;
+  padding: 0;
+}
+
+.impact-sectors li {
+  padding: 2px 9px;
+  font-size: 11px;
+  color: var(--ink-soft);
+  background: rgba(148, 163, 184, 0.12);
+  border-radius: 999px;
+}
+
+.impact-summary {
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink);
+  word-break: keep-all;
+}
+
+.impact-note {
+  margin-top: 6px;
+  font-size: 10px;
+  color: var(--ink-faint);
+}

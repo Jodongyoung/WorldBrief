@@ -12,6 +12,17 @@
  * @property {string} [note]                     피해 내용
  * @property {[number, number]} [coords]         [경도, 위도]. 있으면 브리핑에서 눌러 지도로 갈 수 있다
  *
+ * @typedef {object} KoreaImpact  한국 영향 비교. 손으로 넣은 참고치이며 나중에 금융 API 값으로 바꿀 수 있게 항목을 나눴다
+ * @property {'HIGH' | 'MEDIUM' | 'LOW'} level
+ * @property {string | null} fxPeak     원·달러 환율 고점. 분쟁과 묶어 말할 수치가 없으면 null
+ * @property {string | null} fxCurrent  원·달러 환율 현재값
+ * @property {string | null} oilImpact  유가·원자재 영향
+ * @property {string[]} keySectors      영향받는 분야
+ * @property {string} summary           한 줄 요약
+ * @property {{ label: string, value: string }[]} [indicators]  근거가 있는 정량 지표 (2~3개)
+ * @property {string} [indicatorNote]   지표 칸에 못 담은 수치
+ * @property {string} [indicatorSource] 지표의 출처
+ *
  * @typedef {object} TimelineEvent
  * @property {string} date    ISO 날짜 (YYYY-MM-DD)
  * @property {string} title   사건 한 줄
@@ -80,6 +91,21 @@ function koQuery(place, terms) {
 export const CONFLICTS = [
   {
     id: 'ukraine',
+    koreaImpact: {
+      level: 'MEDIUM',
+      fxPeak: null,
+      fxCurrent: null,
+      oilImpact: '2022년 러시아산 공급 불안으로 원유·유연탄 급등',
+      keySectors: ['에너지', '곡물·식품', '비료·원자재'],
+      summary: '대러 교역이 줄고, 원자재·곡물 급등이 식품 물가로 번짐',
+      indicators: [
+        { label: '대러 교역 · 2022', value: '-23%' },
+        { label: '원유·유연탄 · 발발 1주', value: '+20~80%' },
+        { label: '가공식품 물가 · 추정', value: '+3.4~6.8%' },
+      ],
+      indicatorNote: '추가 상승 압력(추정): 외식 +0.6~1.2% · 배합사료 +5.3~10.6%',
+      indicatorSource: '한국무역협회 · 한국건설산업연구원 · 한국농촌경제연구원(2022)',
+    },
     name: '러시아–우크라이나 전쟁',
     region: '우크라이나 동부·남부',
     coordinates: [35.2, 48.4],
@@ -123,6 +149,14 @@ export const CONFLICTS = [
   },
   {
     id: 'sudan',
+    koreaImpact: {
+      level: 'LOW',
+      fxPeak: null,
+      fxCurrent: null,
+      oilImpact: '제한적',
+      keySectors: [],
+      summary: '한국과의 교역 비중이 작아 직접 영향은 제한적',
+    },
     name: '수단 내전',
     region: '수단 하르툼·다르푸르',
     coordinates: [32.53, 15.5],
@@ -165,6 +199,14 @@ export const CONFLICTS = [
   },
   {
     id: 'myanmar',
+    koreaImpact: {
+      level: 'LOW',
+      fxPeak: null,
+      fxCurrent: null,
+      oilImpact: '제한적',
+      keySectors: ['현지 진출 기업'],
+      summary: '현지에 진출한 기업의 사업 위험 외에는 영향이 제한적',
+    },
     name: '미얀마 내전',
     region: '미얀마 샨·라카인·사가잉',
     coordinates: [96.1, 21.9],
@@ -208,6 +250,14 @@ export const CONFLICTS = [
   },
   {
     id: 'gaza',
+    koreaImpact: {
+      level: 'LOW',
+      fxPeak: null,
+      fxCurrent: null,
+      oilImpact: '중동 확전 우려 시 유가 변동성 확대',
+      keySectors: ['원유·에너지', '건설·플랜트'],
+      summary: '직접 영향은 작지만 중동 전역으로 번지면 에너지 위험이 커짐',
+    },
     name: '가자 전쟁',
     region: '가자 지구·이스라엘 남부',
     coordinates: [34.4, 31.42],
@@ -251,6 +301,14 @@ export const CONFLICTS = [
   },
   {
     id: 'korea',
+    koreaImpact: {
+      level: 'MEDIUM',
+      fxPeak: null,
+      fxCurrent: null,
+      oilImpact: null,
+      keySectors: ['금융·외환', '방위산업', '관광'],
+      summary: '긴장이 높아지면 원화와 투자심리에 영향, 대체로 단기 변동',
+    },
     name: '한반도 정전 체제',
     region: '한반도 군사분계선',
     coordinates: [127.0, 38.0],
@@ -294,6 +352,14 @@ export const CONFLICTS = [
   },
   {
     id: 'karabakh',
+    koreaImpact: {
+      level: 'LOW',
+      fxPeak: null,
+      fxCurrent: null,
+      oilImpact: null,
+      keySectors: [],
+      summary: '교전이 끝나 한국 경제에 미치는 영향은 제한적',
+    },
     name: '나고르노카라바흐 분쟁',
     region: '아제르바이잔·아르메니아',
     coordinates: [46.75, 39.82],
@@ -336,6 +402,14 @@ export const CONFLICTS = [
   },
   {
     id: 'iraq',
+    koreaImpact: {
+      level: 'LOW',
+      fxPeak: null,
+      fxCurrent: null,
+      oilImpact: null,
+      keySectors: ['건설·플랜트', '원유·에너지'],
+      summary: '종전. 이라크는 원유 도입·건설 수주 상대국으로 정세 점검 대상',
+    },
     name: '이라크 전쟁',
     region: '이라크',
     coordinates: [44.37, 33.31],
@@ -379,6 +453,14 @@ export const CONFLICTS = [
   // 교전 없는 임박·우려 상태
   {
     id: 'taiwan-strait',
+    koreaImpact: {
+      level: 'HIGH',
+      fxPeak: null,
+      fxCurrent: null,
+      oilImpact: '충돌 시 해상 운임·원자재 변동성 확대 우려',
+      keySectors: ['반도체', '해상물류', '전자·부품'],
+      summary: '실제 교전은 없음. 충돌·봉쇄 시 주요 해상로와 반도체 공급망에 직접 충격',
+    },
     name: '대만 해협 긴장',
     region: '대만·대만 해협',
     coordinates: [120.96, 23.7],
@@ -416,6 +498,14 @@ export const CONFLICTS = [
   // 실제 보도를 바탕으로 직접 정리한 항목 (목업 아님). 초기 보도라 세부 내용은 바뀔 수 있다
   {
     id: 'us-cuba-2026',
+    koreaImpact: {
+      level: 'LOW',
+      fxPeak: null,
+      fxCurrent: null,
+      oilImpact: '제한적',
+      keySectors: [],
+      summary: '원유 공급 비중이 작아 직접 영향은 제한적. 지정학 위험은 점검 필요',
+    },
     name: '미국–쿠바 군사 충돌',
     region: '쿠바 아바나',
     coordinates: [-82.3666, 23.1136],
@@ -481,6 +571,19 @@ export const CONFLICTS = [
   // 2026년 사건은 2026년 말 보도를 바탕으로 정리했다. 세부 내용은 바뀔 수 있다
   {
     id: 'us-iran',
+    // 환율: 2026-07-02 주간거래 종가(고점), 2026-12-30 종가. 유가: EIA 현물 2026-02-27 → 04-07 (2차 인용)
+    koreaImpact: {
+      level: 'HIGH',
+      fxPeak: '1,555.8원',
+      fxCurrent: '1,333원대',
+      oilImpact: '브렌트유 현물 배럴당 71달러대 → 최고 138달러 급등',
+      keySectors: ['원유·에너지', '해상물류', '석유화학'],
+      summary: '중동산 원유 의존도 70% 안팎, 호르무즈 봉쇄 시 운임·수입물가 직격',
+      indicators: [
+        { label: '브렌트 현물 · 2.27→4.7', value: '+94%' },
+        { label: '중동산 원유 의존도', value: '약 70%' },
+      ],
+    },
     name: '미국·이스라엘–이란 전쟁',
     region: '이란·페르시아만',
     coordinates: [51.39, 35.69],
@@ -525,6 +628,18 @@ export const CONFLICTS = [
   },
   {
     id: 'yemen',
+    koreaImpact: {
+      level: 'MEDIUM',
+      fxPeak: null,
+      fxCurrent: null,
+      oilImpact: '홍해 우회에 따른 운임 변동성 확대',
+      keySectors: ['해상물류', '자동차·가전 수출', '원유·에너지'],
+      summary: '홍해 항로가 막히면 유럽행 수출의 운송 기간과 운임이 늘어남',
+      indicators: [
+        { label: '컨테이너 운임지수(SCFI) · 2023.12→2024.1', value: '+122%' },
+      ],
+      indicatorSource: '상하이발 운임 기준(한국발 운임과 다를 수 있음)',
+    },
     name: '예멘 내전·홍해 사태',
     region: '예멘·홍해',
     coordinates: [44.21, 15.35],
@@ -570,6 +685,14 @@ export const CONFLICTS = [
   },
   {
     id: 'syria',
+    koreaImpact: {
+      level: 'LOW',
+      fxPeak: null,
+      fxCurrent: null,
+      oilImpact: null,
+      keySectors: ['건설·플랜트'],
+      summary: '교역 비중이 작아 직접 영향은 제한적',
+    },
     name: '시리아 내전',
     region: '시리아',
     coordinates: [36.29, 33.51],
@@ -614,6 +737,14 @@ export const CONFLICTS = [
   },
   {
     id: 'libya',
+    koreaImpact: {
+      level: 'LOW',
+      fxPeak: null,
+      fxCurrent: null,
+      oilImpact: '산유 차질 시 일시적 변동',
+      keySectors: ['건설·플랜트'],
+      summary: '과거 수주 사업이 있던 곳이나 현재 직접 영향은 제한적',
+    },
     name: '리비아 내전',
     region: '리비아',
     coordinates: [13.19, 32.89],
@@ -659,6 +790,14 @@ export const CONFLICTS = [
   },
   {
     id: 'afghanistan',
+    koreaImpact: {
+      level: 'LOW',
+      fxPeak: null,
+      fxCurrent: null,
+      oilImpact: null,
+      keySectors: [],
+      summary: '종전. 한국 경제에 미치는 영향은 제한적',
+    },
     name: '아프가니스탄 전쟁',
     region: '아프가니스탄',
     coordinates: [69.17, 34.53],
@@ -699,6 +838,14 @@ export const CONFLICTS = [
   },
   {
     id: 'tigray',
+    koreaImpact: {
+      level: 'LOW',
+      fxPeak: null,
+      fxCurrent: null,
+      oilImpact: '제한적',
+      keySectors: [],
+      summary: '한국과의 교역 비중이 작아 직접 영향은 제한적',
+    },
     name: '에티오피아 티그라이 전쟁',
     region: '에티오피아 티그라이',
     coordinates: [39.47, 13.49],

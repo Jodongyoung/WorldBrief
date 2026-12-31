@@ -1,5 +1,6 @@
 import { Fragment, useEffect, useRef, useState } from 'react'
 import { FACILITY_TYPES, STATUS, eventKey, facilityKey } from '../data/conflicts.js'
+import KoreaImpact from './KoreaImpact.jsx'
 
 const formatDate = (iso) => iso.replaceAll('-', '.')
 
@@ -206,6 +207,8 @@ export default function BriefingPanel({ conflict, activeKey, onLocate, onReplay,
             ))}
           </dl>
         </section>
+
+        {conflict.koreaImpact && <KoreaImpact impact={conflict.koreaImpact} />}
 
         {conflict.timeline?.length > 0 && (
           <section>
