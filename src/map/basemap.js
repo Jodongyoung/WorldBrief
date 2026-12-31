@@ -205,7 +205,7 @@ export function raiseBuildings(map, fromZoom = BUILDING_ZOOM) {
 function addAtmosphere(map) {
   map.setProjection({ type: 'globe' })
   map.setSky({
-    'atmosphere-blend': ['interpolate', ['linear'], ['zoom'], 0, 1, 5, 0.9, 7.5, 0],
+    'atmosphere-blend': ['interpolate', ['linear'], ['zoom'], 0, 1, 4, 0.8, 5.5, 0], // 지구본 테두리가 화면 밖인 배율에서는 그리지 않는다
     'sky-color': '#8ec5f5',
     'horizon-color': '#e6f1fb',
     'sky-horizon-blend': 0.6,

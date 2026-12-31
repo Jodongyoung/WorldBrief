@@ -68,29 +68,56 @@ ul {
 }
 
 /* 지도는 항상 화면 전체에 고정한다. 패널은 그 위에 겹쳐 띄운다 */
+.space,
 .map {
   position: fixed;
   inset: 0;
   width: 100vw;
   height: 100vh;
-  /* 지구본 바깥의 우주: 은은한 별빛 (그림 파일 없이 CSS만) */
-  background-color: #050914;
+}
+
+/* 지구본 바깥의 우주: 은은한 별빛 (그림 파일이나 애니메이션 없이 CSS만).
+   한 번 그린 뒤 그대로 쓰도록 별도 레이어로 둔다 */
+.space {
+  background-color: #040712;
   background-image:
-    radial-gradient(1px 1px at 23px 41px, rgba(255, 255, 255, 0.9), transparent 100%),
-    radial-gradient(1px 1px at 131px 97px, rgba(255, 255, 255, 0.6), transparent 100%),
-    radial-gradient(1.4px 1.4px at 187px 23px, rgba(190, 215, 255, 0.8), transparent 100%),
-    radial-gradient(1px 1px at 67px 163px, rgba(255, 255, 255, 0.5), transparent 100%),
-    radial-gradient(1.6px 1.6px at 251px 211px, rgba(255, 240, 215, 0.7), transparent 100%),
-    radial-gradient(1px 1px at 313px 71px, rgba(255, 255, 255, 0.55), transparent 100%),
-    radial-gradient(circle at 50% 45%, #12213f 0%, #050914 70%);
+    radial-gradient(1px 1px at 41px 67px, rgba(255, 255, 255, 0.65), transparent 100%),
+    radial-gradient(1px 1px at 187px 23px, rgba(190, 215, 255, 0.7), transparent 100%),
+    radial-gradient(1px 1px at 263px 211px, rgba(255, 255, 255, 0.5), transparent 100%),
+    radial-gradient(1.4px 1.4px at 97px 331px, rgba(255, 255, 255, 0.85), transparent 100%),
+    radial-gradient(1.4px 1.4px at 353px 149px, rgba(255, 236, 205, 0.75), transparent 100%),
+    radial-gradient(circle at 50% 45%, #0f1d38 0%, #040712 70%);
   background-size:
-    230px 230px,
     290px 290px,
-    350px 350px,
+    290px 290px,
+    290px 290px,
     410px 410px,
-    470px 470px,
-    530px 530px,
+    410px 410px,
     100% 100%;
+  transform: translateZ(0);
+}
+
+/* 지구본 테두리의 광채. 위치와 크기는 map/globeHalo.js가 맞춘다.
+   box-shadow·filter는 크기가 바뀔 때마다 흐림을 다시 계산하므로, 한 번 그린 그라데이션을 transform으로만 늘린다.
+   지구본 테두리(반지름 300px)가 상자 반지름 360px의 83.3% 자리에 온다 */
+.globe-halo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 720px;
+  height: 720px;
+  border-radius: 50%;
+  background: radial-gradient(
+    closest-side,
+    transparent 82%,
+    rgba(125, 190, 255, 0.6) 83.6%,
+    rgba(80, 150, 250, 0.26) 87%,
+    rgba(59, 130, 246, 0.09) 93%,
+    transparent 100%
+  );
+  visibility: hidden;
+  pointer-events: none;
+  will-change: transform, opacity;
 }
 
 /* 출처 표기: 오른쪽 아래 ⓘ 단추로 접어 두어 다른 UI를 가리지 않게 한다 */

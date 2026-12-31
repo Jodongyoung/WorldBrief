@@ -3,6 +3,7 @@ import { AttributionControl, Map as MapLibreMap, Marker, setWorkerUrl } from 'ma
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url'
 import 'maplibre-gl/dist/maplibre-gl.css'
 import { STYLE_URL, setupBasemap } from './basemap.js'
+import { attachGlobeHalo } from './globeHalo.js'
 import {
   FILL_LAYER,
   STRIKE_LAYERS,
@@ -65,6 +66,7 @@ function createMarker({ id, name, status }) {
 export default function MapView({ ref, conflicts, focusable, replay, replayEvent, replayRun, replayFlightMs, selectedId, strikeKey, onSelect, onStrike }) {
   const container = useRef(null)
   const mapRef = useRef(null)
+  const halo = useRef(null)
   const [ready, setReady] = useState(false)
   const [failed, setFailed] = useState(false)
   // 마커의 클릭 처리기는 만들 때 한 번만 붙이므로 최신 값은 여기서 읽는다
@@ -109,6 +111,7 @@ export default function MapView({ ref, conflicts, focusable, replay, replayEvent
       loaded = true
       setupBasemap(map)
       setupConflictLayers(map)
+      attachGlobeHalo(map, halo.current)
       setFailed(false)
       setReady(true)
     })
@@ -272,6 +275,9 @@ export default function MapView({ ref, conflicts, focusable, replay, replayEvent
 
   return (
     <>
+      {/* 뒤에서부터: 별이 있는 우주, 지구본 광채, 지도(지구본 바깥은 투명) */}
+      <div className="space" aria-hidden="true" />
+      <div ref={halo} className="globe-halo" aria-hidden="true" />
       <div ref={container} className="map" />
       {failed && (
         <div className="notice" role="alert">
