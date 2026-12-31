@@ -1,0 +1,45 @@
+name: 뉴스 피드 갱신
+
+on:
+  schedule:
+    # 매일 09:17, 15:17, 21:17 KST (cron은 UTC 기준). 정각은 예약이 몰려 늦거나 빠질 수 있어 17분으로 비켜 둔다
+    - cron: '17 0,6,12 * * *'
+  workflow_dispatch:
+
+# 바뀐 피드를 main에 직접 커밋·푸시한다
+permissions:
+  contents: write
+
+concurrency:
+  group: update-feed
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      # 수집 스크립트는 Node 내장 기능만 쓰므로 npm install이 필요 없다
+      - name: 뉴스 수집
+        run: npm run update:feed
+        env:
+          # 선택: 저장소 Secrets에 있으면 LLM이 한국어로 요약한다. 없으면 제목·링크만 저장한다
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: 피드가 바뀌었을 때만 커밋·푸시
+        run: |
+          git add public/data/conflictsFeed.json
+          if git diff --cached --quiet; then
+            echo "피드 변경 없음"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: 뉴스 피드 자동 갱신"
+          # 수집하는 사이 main에 다른 커밋이 올라왔으면 그 위에 얹는다
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

@@ -1,0 +1,36 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# API keys
+.env
+.env.local
+.env.*.local
+
+# 개인 도구 설정과 배포 연결 정보
+.claude/settings.local.json
+.vercel
+
+# MCP 서버 설정 (개인 환경)
+.mcp.json
