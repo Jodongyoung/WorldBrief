@@ -1,125 +1,129 @@
 {
-  "updatedAt": "2026-12-30T08:22:29.116Z",
+  "updatedAt": "2026-12-31T00:18:20.736Z",
   "conflicts": {
     "ukraine": {
-      "lastUpdated": "2026-12-30T08:22:29.116Z",
-      "sourceHash": "llm:804e0ad47e09ed68",
-      "summary": "러시아와 우크라이나 간 전선 교전과 패트리어트 미사일 추가 인도 논의가 이어지는 가운데, 포로 1,400명 교환 계획이 추진되고 있습니다.",
-      "statusSuggestion": "ongoing",
+      "lastUpdated": "2026-12-31T00:18:20.736Z",
+      "sourceHash": "plain:2d897c26b4ac30e9",
       "destroyedFacilities": [],
       "timeline": [
         {
-          "date": "2026-12-30",
-          "title": "우크라이나, 새해 휴전 교환으로 포로 700명 맞이할 예정",
-          "target": "포로",
-          "impact": "",
+          "date": "2026-12-31",
+          "title": "우크라이나가 쿠르스크 주를 공격하여 러시아 경찰서를 습격했고, 이로 인해 다수의 사상자가 발생했습니다.",
+          "target": "쿠르스크",
+          "impact": "타격 보도 (기사 제목 기준)",
+          "district": "쿠르스크",
+          "coords": [
+            36.19,
+            51.73
+          ],
           "severity": "medium",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRjhjSGY5VmV0Z1VseVN0QkFmM2F0dTFQVmZpOFdPUXJsVEVLLWVaZzFfemhTUi13Y3BpZ2VYMXp0STBlbklnVERzWjJFckVZZHNJTjRIS0ZkaEV3RDhGWENNS0FRUUhfZUYzRnF1by1fZ0NUSGpmd0hUNnhSUmV1UjBUTkc3dzNmSTZBRWNQc0FIRkwyYnJmWFNWcTNUUm9icDd3ajBHLVlEZw?oc=5",
-          "sourceName": "Vietnam.vn",
-          "similar": 2
-        },
-        {
-          "date": "2026-12-30",
-          "title": "Su-35 전투기, 우크라이나 공군에 심각한 문제 야기",
-          "target": "우크라이나 공군",
-          "impact": "",
-          "severity": "medium",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRi0wTlBkLU10TW04ZTVKOTFHenhVRmlTcl9BTDN6UHJrYjk3UFBqV2M5WHMxNElmQnNONldNS054SW9pRXAtNENnZXNMcnV2RS01N0VtYWJzLU9sREdueDNpZjZnVU84VEFtZUFFZXBLc25oRG9IRGQ4UnNVaEM1bEZCSURWTzFSUlRpZmE1TUx4RTZNeU8zSFh3bzZGbXF6ZGg3Vg?oc=5",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZmtXdDlrMmJYbUxSSjRpZHlYdmMtWWRhbXZvM2ZhS1NyUE4tZl9uNFVPS0JPWU5ZeUhWQTF3SWZPLTFtYXQxSU1JUFFiZGVSNF9rN3NBMTRyRHpZYkEyR2tYZy1icHhPRVpMUkZfUGlmUGEtSHRGYm9aeVhfZ1cwNGxBa1Q2cGN5dDRTVTFHcTlyMC1QY3p3cVpPZzBEMWpMWVE?oc=5",
           "sourceName": "Vietnam.vn"
         },
         {
-          "date": "2026-12-30",
-          "title": "여러 국가, 우크라이나에 패트리어트 미사일 추가 인도 합의",
-          "target": "우크라이나",
-          "impact": "",
-          "severity": "medium",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY0RGWlM5NFZzQXVfdThkcEhZNk5SVmZ5RVM2WnduV1Etd3YxdmE2dzQ5WU04ZUN3NkE4SzBiUHRxeGFaekp1QkE3VjRIMFF1NnRtc2RJTlNzQmFwOTdXTWczTnpmNU1XSnluLUloUDlBbVI4LXNKYkNOZF9ub2tFbEhOQkZPcXBZemhkUmNUbVlxcmRhUXN0MjA5bExyRlRZdHVKN0xYeWlxZUhIMVNOdw?oc=5",
-          "sourceName": "Laodong.vn"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "우크라이나 로봇팀, 전선에서 신기록 경신 및 자체 경호원 배치 예정",
-          "target": "전선",
-          "impact": "",
-          "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYmJqa1d1dVhXVkFQOUVkOG5rbHhicGN3WWZUd3I3VGZPMV8xc2NMTHVKWWxJQ01HXy1jU0Z6WDNDSzBKLXRtR0lSMGY1d045MURKcFJ0QVEyN2NqN3FMVzFjNnBzYy1mdTc0aDcwOXRmMGFNT2ZRRjNONGxKSnpySkNQUEtlMlEwS2x6NkJTYVdtdw?oc=5",
-          "sourceName": "Vietnam.vn"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "2026년 러시아-우크라이나 전장: 상황을 좌우하는 세 개의 주요 전선",
-          "target": "전장",
-          "impact": "",
-          "severity": "medium",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaHVPdTQycHdVYnhEXy11LVJ3aWhLcjQxQm9qajN4OW5uOFkwaXd0TjJvLUtlYmcwUzRTYl9OY1NvUGZMQUpxOWdXNXlMVTE2ZWRBQS1HMDVWbExxYVZ2NmprbGtqSmh6QzRjZjU4YzRnSVFlTUViSjNyejUwci1SYnFKX2tMOTE4VC1Bd1lNbFg4Zw?oc=5",
-          "sourceName": "Vietnam.vn"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "우크라이나 대통령, 러시아와의 전쟁 종식 위한 핵심 요소 제시",
+          "date": "2026-12-31",
+          "title": "'난타전' 러-우크라, 새해 맞아 48시간 휴전 돌입",
           "target": "",
           "impact": "",
-          "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmZCNDRrZkVxaDNZdVlpdHJmSmNKQXdLYzREb3ZfQ3RRaWo3YlZRNEJ2cXFibE1LUWU4MUVNNXFGcmJjeTlpTVNvMi1HNHJrU2pfc2hVSlMyR2s5SnNkaDVCSUVJOFkxa19wUHN2TnUxMUlLM3dJeW9CQTB6WDdnSWVrcEZ3dW1fdV9tT3E1LWhjemRaTG9UUw?oc=5",
-          "sourceName": "Vietnam.vn"
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NQW9XMXluMWtlN2lZQ2tsbHFYN3Vqbk5rbXduR3l1RHRpTEZ2Y1AxWGhwWlBjSWZkeTVjN0szWE5XWWdnZlBhVXFnNE5FU25IakdBNEtvdjY2R2ZrV3NUV3k5eUw?oc=5",
+          "sourceName": "매일일보",
+          "similar": 1
         },
         {
-          "date": "2026-12-30",
-          "title": "미국 대통령, 러시아-우크라이나 전쟁 포로 1,400명 교환 계획 발표",
-          "target": "포로",
+          "date": "2026-12-31",
+          "title": "트럼프·푸틴, 협상 재개…美 쿠바공습 후 진퇴양난",
+          "target": "",
           "impact": "",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00NnhqUUphYjlhV1FPYTlQVEtCcGlZT054b3lWeW1XWkNsaW1GN2VtMHN5bTIxRVVKaGZ3cmVjQjNWQl9fc2lfV0dRSU9qZHVGQTQ3SlVhWXYxV2lyN1YzZDQwaDJhTzVjbXd4OXM4QW1rUGZU?oc=5",
+          "sourceName": "연합뉴스 한민족센터",
+          "similar": 1
+        },
+        {
+          "date": "2026-12-31",
+          "title": "서방, 우크라이나에 대한 원조 집중으로 방공 미사일 창고 점차 고갈",
+          "target": "군사 시설",
+          "impact": "미사일 공격 보도 (기사 제목 기준)",
+          "facility": "군사 시설",
+          "coords": [
+            35.38,
+            48.4
+          ],
           "severity": "medium",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNHpyT01WNjFXR1dZQVRuU0NuZldEMnFuWVl3VjM2WGJpYm1MZmZqcUZORjNaOFZNb3N2Rjl6UlViS2tiOWxUajdpb2JKajlCaDhWUGIwdDZHVEhiMFp0V0hXZkJ5UkV6Q0lkb295bFBmSm5wUkJabVNyaEZ3MnU5VTVOZWYtTG96UkdsVnlqcjR1djdpb0E?oc=5",
-          "sourceName": "Vietnam.vn",
+          "facilityType": "military",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdGplc2NxbzI5UVJVSTloTnRyR0lNcHc0Wkp1RnRsUW5NR2htcFdMME9ieVY5Z0wxa3dDVW1EdkZZR0hvRWRFMWs3eEQ0V3JrQVZGTGhWZ0thSVBqTHZfeHZBTVFpN01GejZtYVIzSlFrOG11N1ZEd05iM1dzWWgwcXp2MU8xQnBQVE85cEM2YWFHVjNSLVc1YlB0a05HUTVmVDJFU3hoYU1GbS1WTTBsMDdsNA?oc=5",
+          "sourceName": "Laodong.vn",
+          "isEstimated": true
+        },
+        {
+          "date": "2026-12-31",
+          "title": "젤렌스키 \"러, 북한제 탄도미사일 동원해 에너지 시설 공습\"",
+          "target": "",
+          "impact": "",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjWlRLZ2N2RXQtUzR2QjAtNEhpMEkxQnlLWk5xamV4cm5hSEppQ1ZUcXpPcjVEUE9iSUZidlVaS1Z4TVdXeV8wYXdqYjdQbGF1VjFvYnp2XzlwTzNkVFVrcTYySXdGVzA5ZHpr?oc=5",
+          "sourceName": "SPN 서울평양뉴스"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "러·우크라, 전쟁포로 700명 추가 교환...31일부터 새해 휴전",
+          "target": "",
+          "impact": "",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nNmdWWm9DVjdaV1NfakctemhVTnRJNTZGQnN5cmN2OUJFX3Vqa0lvYjh3SF9mYWlCSDhZTVFLb3dyT0xlaGc4M2RIVU1YNUdvdHJMRUR4d3R1YXFqa3pSYkkyWGZXc1RWUXRJ?oc=5",
+          "sourceName": "SPN 서울평양뉴스"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "전쟁으로 얼룩진 2026…이란에서 우크라이나까지",
+          "target": "",
+          "impact": "",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LTmFZTVZmc0MxVm8xcjQxODBFUVBWRUFXWnVaZ29YSFl6V3hpbkdNbVhuYnd1X051ZzVyV3d5TTdHcXlSTXhKWHNKbFpZWGZaSlA0OXZFZEs4VnRCZ0tsMlZnM3pxeTZmQVh0QXJ0SUtpNjNN?oc=5",
+          "sourceName": "연합뉴스 한민족센터"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "트럼프 \"푸틴, 전쟁 끝내고 평화 원해\"…비트코인 4만9000달러 회복·유가 하락",
+          "target": "",
+          "impact": "",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93NllRUTBQRHRvdDd0Nm9ocjFEUmJ1YWFDT3ROYWtlVUZESy1IdVZEYm95ek5jQ0hoOTRaOUtaU0JtNzMtd2NwYVZVWlFHcmFU?oc=5",
+          "sourceName": "블루밍비트",
           "similar": 1
         }
       ]
     },
     "sudan": {
-      "lastUpdated": "2026-12-30T05:28:43.242Z",
-      "sourceHash": "llm:26a051cd45f78c5d",
-      "summary": "수단 내전으로 민간인 사상자가 급증하고 에티오피아와의 국경 긴장이 고조되며 유엔이 긴급회의를 소집했습니다.",
-      "statusSuggestion": "ongoing",
+      "lastUpdated": "2026-12-31T00:18:20.736Z",
+      "sourceHash": "plain:703c8af560183828",
       "destroyedFacilities": [],
       "timeline": [
         {
           "date": "2026-12-29",
-          "title": "수단 분쟁으로 인한 민간인 사상자 발생률 심각한 수준 도달",
-          "target": "민간인",
-          "impact": "민간인 사상자 발생률 심각",
-          "district": "하르툼",
-          "coords": [
-            32.56,
-            15.5
-          ],
-          "severity": "high",
+          "title": "수단의 분쟁으로 인한 민간인 사상자 발생률은 심각한 수준에 이르렀습니다.",
+          "target": "",
+          "impact": "",
           "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2tBRW5LbkV1VHliNVE2MzBFc1hsbTJwZ05qb0FDdUNOc0NZSWM3TGxGci03UmpDNjNrbGhZWmotY2hZUmY2cUtQVld4ZGtoSk5tYV9NYjVpRzQtcXNDMVdINXZkT211N0VhMGR5Wm4zWnpXU0pqNnc4OENNNlZRRmUzWmRfQXYyMVBNZXB3elZlTF8tbmc?oc=5",
           "sourceName": "Vietnam.vn"
         },
         {
           "date": "2026-12-29",
-          "title": "유엔, 에티오피아 접경 수단 교전 사상 및 피란 경고",
-          "target": "주민",
-          "impact": "사상 및 피란 발생",
-          "severity": "high",
+          "title": "유엔, 에티오피아 접경 수단 교전 사상·피란 경고",
+          "target": "",
+          "impact": "교전 보도 (기사 제목 기준)",
+          "severity": "medium",
           "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RMXlEVzlma215cU1TSjRkSTg5bjZjelJDNy1FZGl0UWVlbEpudWZWdFQ3Q2l1eUFiX3pJZ3pWQmRXLTNlOWt6VVMtUEo5a1lPWUFfNHRXNlnSAV5BVV95cUxPczQ3bTZvLVhfbHNIbkpnX0c1emJqNVVYMklYbENfZzk1Ulgzb21JU29obDBSQkNJX3ZZX09qdDgwbkRlajhNdGtpanU5QU5JRXVEZE9aQWVKQUNCWmVB?oc=5",
           "sourceName": "토큰포스트"
         },
         {
           "date": "2026-12-28",
-          "title": "수단, 주에티오피아 대사 소환 및 국경 검문소 폐쇄…유엔 안보리 긴급회의 개최",
-          "target": "국경 검문소",
+          "title": "수단, 주에티오피아 대사 소환·국경 검문소 폐쇄…유엔 안보리 28일 긴급회의",
+          "target": "",
           "impact": "",
-          "severity": "medium",
           "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qM2xGLVB4VUd4aGdJWFRzYWVJRUYwaVFzUUZfVFB1V2NOS2trU2h0VDRRWGY0dW44SzY0MjQ4YTh0SjZzS29odHhKMl95Ml9MMXYydDVlenhnNHpzZjV0UA?oc=5",
-          "sourceName": "메트로신문",
-          "similar": 1
+          "sourceName": "메트로신문"
         },
         {
           "date": "2026-12-28",
-          "title": "수단 군부, 반군이 에티오피아에서 건너와 공격했다고 주장",
-          "target": "수단 군부",
-          "impact": "",
+          "title": "수단 내전 국경도 불씨…군부 \"반군, 에티오피아서 건너와 공격\"",
+          "target": "",
+          "impact": "타격 보도 (기사 제목 기준)",
           "severity": "medium",
           "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EbTBodThsN2Mwb2lVVzZyQnIzak9va3BZc1d1SXdnbmpRX196Tmc3RXo5VG5LWXhMeUtPLTA4b2RTcTFhTEJZZ0ctX1RsRzhiMFFZb3dQb1ExMnNjNDZ2TG92V3ZYWjJiTTFmOFFxem0yd2JQ?oc=5",
           "sourceName": "연합뉴스 한민족센터",
@@ -128,198 +132,129 @@
       ]
     },
     "myanmar": {
-      "lastUpdated": "2026-12-30T08:22:29.116Z",
-      "sourceHash": "llm:c1ecbbe5cb396200",
-      "summary": "미얀마에서 군사정권과 반군 간의 공세와 충돌이 이어지는 가운데 일부 지역에서는 일시 휴전 및 평화회의 추진 움직임이 나타났습니다.",
-      "statusSuggestion": "ongoing",
+      "lastUpdated": "2026-12-31T00:18:20.736Z",
+      "sourceHash": "plain:2e4081cde16479f6",
       "destroyedFacilities": [],
-      "economicLoss": "루비 광산 허브 공습 등으로 인한 국부적 피해 발생",
       "timeline": [
         {
+          "date": "2026-12-25",
+          "title": "미얀마 정권 ‘성탄절 36시간 공격 중단’ 선언…임시정부 “민간인 살해 안 지워져”",
+          "target": "",
+          "impact": "타격 보도 (기사 제목 기준)",
+          "severity": "medium",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNTh2WFNoTTVjYTl6ZktvVEx1aXpvZGVHNTlLN09EM042cXROSzV1b1N6Tm5uanNWdzgwbGNYQWp5RzY3Z2pPZVZQdDlpVU03Q1RyZURWUXpjbF9PTFVrbV9jLXhkSU5BanVzLU8yQ0JCVEtwR3RhdFlFc1d2QVBBaXJ3?oc=5",
+          "sourceName": "한겨레"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "[아시아 국제정세] 미얀마, 성탄절 기간 군사 공세 일시 중단…2027년 2월 평화회의 추진",
+          "target": "",
+          "impact": "",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPNDVfUEJzV0xpZzhyRjBlQUt6WWFfWV9vNWh0M2ZFb1BSYzFzeFRPNFBzaE1Wc1p6Q1BTMEY5MVpsVU1DRUVYLTZfUnlJQQ?oc=5",
+          "sourceName": "한국IT산업뉴스"
+        },
+        {
           "date": "2026-12-24",
-          "title": "미얀마 정부, 평화로운 성탄절 위해 반군과 36시간 일시 휴전",
+          "title": "미얀마 대통령 \"평화로운 성탄절 위해 반군과 36시간 일시 휴전\"",
           "target": "",
           "impact": "",
-          "severity": "low",
           "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlX2drYVpSSVFSNEJaZWpKUHNEOG1zRE0zTkZCY253Szl6SjFfRmtLcFJiSllTZTRGNFQtN3RJc2kyOWxRclpPOFZTVFQ2eGZoLTFYV1F4dUZGSGlyclFMck13c1MzbVQ1aGpqN19PMFFNaFduYmfSAXZBVV95cUxOOFJHT05weWlHRHl3OHB4YWgtbjQzMUs2UFgwaXcyOGc3Tk9Od3lSUXF2aXRNMnBOQnQ0Qm5XZU9oVktfaEZLTVVteWh3UFA0NmFRaThvQUVNUGNRb0RlanFrMlVzUTE2TkF0NXUzck9XMVdETlR3?oc=5",
-          "sourceName": "MBC 뉴스",
-          "similar": 1
-        },
-        {
-          "date": "2026-12-29",
-          "title": "미얀마 군부 지지 정부, 반군과의 대화를 위한 새로운 평화 계획 준비",
-          "target": "",
-          "impact": "",
-          "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13dkVrVXRsVGVjVzV1V3drS1A2b19zdnJ6Mnd5T2dZUVpSckZjNjBzYkxNN28ySTZtZHdmUW52UDJQT1VDMm1PNzkwUXNuWTBKdDhwdGtnTkQ5ODJubEE?oc=5",
-          "sourceName": "朝日新聞",
-          "originalTitle": "Myanmar’s military-backed government prepares new peace plan to engage rebels"
-        },
-        {
-          "date": "2026-12-29",
-          "title": "로이코에서 열리려던 미얀마 정권의 평화회의, 공격으로 중단",
-          "target": "평화회의",
-          "impact": "",
-          "district": "Loikaw",
-          "severity": "medium",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQTVWSXk5cXJNZTRWakRZTUR4N3AyaVpNMW1UcDdxY0taN1Rrd216X1ZMNHJ1T0VHbGFmazZkNWs2SlplbjJZVHBvX2ZEMWxnN2tLNGNfX3MtamZ0SU1hdkVXaFN3aGQ1aXp0LWdkZ0RLLWY5eXZNUE92VW1lNnU1dWxNTllGaV9JcVQ5aS1INnROQnBSeHlCOXd6WTF2TzlVbkow?oc=5",
-          "sourceName": "The Irrawaddy",
-          "originalTitle": "Myanmar Regime’s Peace Conference in Loikaw Halted by Attack"
-        },
-        {
-          "date": "2026-12-28",
-          "title": "미얀마 군부 공습으로 루비 광산 허브에서 13명 사망",
-          "target": "루비 광산",
-          "impact": "13명 사망",
-          "facility": "루비 광산",
-          "coords": [
-            96.28,
-            21.9
-          ],
-          "severity": "high",
-          "facilityType": "industry",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfX09UTnA2TkNmR0dYX2NkQUpncncweFFyWTJqeTRiQ1o0U1VjbmFPVWtpUldBdVBGY3JVZFNWOGlsOThnbjRtQWxKT2JSX1BKSjdja2tFZ19YaS1LVDl4dHQyNkpBWjgzeWJzSG5jSW1fVkwt?oc=5",
-          "sourceName": "New Age BD",
-          "originalTitle": "13 people killed in Myanmar junta air strike on ruby mine hub",
-          "isEstimated": true
-        },
-        {
-          "date": "2026-12-28",
-          "title": "미얀마 군부, 국경 거점 지역에서 철수",
-          "target": "국경 거점",
-          "impact": "",
-          "severity": "medium",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfNGNyUmdSU1VsVzRVRU1oSVppRG50TjdOU0x6Q2xtUWVKX2ZlcTBRa2phSWkyZk95bjBXRlhkUXczOWJIUk9fa0ZKVjEyN0JMb2JFRlhTZGlHRlhPcXdqZVVKRzBQVi1abG9aX216Wm4?oc=5",
-          "sourceName": "New Age BD",
-          "originalTitle": "Myanmar troops withdraw from border hub, ethnic rebels say"
-        },
-        {
-          "date": "2026-12-28",
-          "title": "카렌 민족 게릴라, 군대가 두 달 전 상실한 마을에서 철수",
-          "target": "마을",
-          "impact": "",
-          "severity": "medium",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RS0dLaFhHUHI1UzJITnVFY2p6LVYzWEVWd0prUUZESndtUHNTNXc1NkRZbDFZNVNHMTNjd1lFdjYwUkVidUdMeW83aER1OFVhZFdOWS1SNEdyclpGZ1E?oc=5",
-          "sourceName": "朝日新聞",
-          "originalTitle": "Ethnic Karen guerrillas in Myanmar leave a town that army lost 2 weeks ago as rival group holds sway"
-        },
-        {
-          "date": "2026-12-26",
-          "title": "미얀마 소수민족 반군, 군부 서부 사령부 장악 주장",
-          "target": "서부 사령부",
-          "impact": "",
-          "severity": "high",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PTlpBckxiT1VSdzFTQlh2YXRpaGZSekNQNkZZdzZveFFNUG8zc1c1d2JWdmVCWTVEN2VfYjY0WXBpd3dmUkpDejdPUFJzS2VVNTZTeVhhY1VfSVpyMHJCRWdXM0Z5LWRxa2RRdXlPQ2RiYWU1YkN2Vmg5YXE?oc=5",
-          "sourceName": "New Age BD",
-          "originalTitle": "Junta western command capture claimed by Myanmar ethnic rebels"
+          "sourceName": "MBC 뉴스"
         }
       ]
     },
     "gaza": {
-      "lastUpdated": "2026-12-30T08:22:29.116Z",
-      "sourceHash": "llm:77b6f58dd591845f",
-      "summary": "이스라엘의 가자지구 및 레바논 공습이 지속되는 가운데, 전쟁 발발 이후 팔레스타인 사망자 수가 7만 5천 명에 이르렀습니다.",
-      "statusSuggestion": "ongoing",
+      "lastUpdated": "2026-12-31T00:18:20.736Z",
+      "sourceHash": "plain:18cedb1fa0382ff1",
       "destroyedFacilities": [],
-      "economicLoss": "가자지구 전역의 광범위한 파괴 및 인명피해 지속",
       "timeline": [
+        {
+          "date": "2026-12-30",
+          "title": "이집트는 하마스 무장 해제 계획을 계속 추진하고 있다.",
+          "target": "",
+          "impact": "",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtUTlrMzRYT0hjWDcyMXZiTHpNTXR1NDJaVWdLNm5Yc19pLUgyek4tc1FvdUVCNEVjNHUzZEdvNHV1U2U5QkhxaVhNZ3ZJRlBaVC1mOS1ZZlNsbW9fNjFhNjhweFBwSEpsS1RyWDNoS0Q5Nk5h?oc=5",
+          "sourceName": "Vietnam.vn"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "가자지구 전쟁으로 인한 사망자 수가 7만 5천 명에 달했습니다.",
+          "target": "",
+          "impact": "",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVWMzYVFXYlZMY3RIdHdvRHAxX2kteVZSOVlnbkxIV25TQWcyNDcwaVA2SUVJQjBoWUtlTzJYRmY1WWNRSEg2TTAtUjhDM3N3NERMRElNSXFhZTlDSmZyeDhIVnl5ODdxRHhZQ1lCUkg4UERvY1h1Rzh0N0ItN3F0cFZ5bWxpRFhDNE93?oc=5",
+          "sourceName": "Vietnam.vn",
+          "similar": 2
+        },
+        {
+          "date": "2026-12-29",
+          "title": "중동 분쟁: 가자지구에서 3년여 동안 7만 5천 명 사망.",
+          "target": "",
+          "impact": "",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOUpzVDBkREhBdTM1OEpFMnFXbTYxeWF2MmdXWTlsYTVkWE5jcG9VQXd1d0FTdVd4T00yME1uVXBEZnhINjh3a0JaUWRlanRrakdLM2dmYzYtanRqTUJKV0ZsbDJ3SDZlbUVobWR1ZWQ3Yng2OEtqZmwyVEZBT1lPUE1jd3kzYVVfeHQwU1lKM2Zzdks0bVFicGhuVUVWZTA?oc=5",
+          "sourceName": "Vietnam.vn"
+        },
         {
           "date": "2026-12-29",
           "title": "가자지구 하루 공습으로 최소 10명 사망",
-          "target": "가자지구",
-          "impact": "최소 10명 사망",
-          "district": "Gaza",
+          "target": "",
+          "impact": "공습 보도 (기사 제목 기준)",
           "severity": "high",
           "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yQUZHcjlIOGl5YnBZbVlJVmlOaEJUTmc4ZnpLaXZIOTluWEpObkNRVjZYUmYzaEJmTkI4SmZzZ1pEdmlSUlQ5VnhzUVU1cW51QThNUER6ZTlrOGJjYWZxZHozUHBlR2NjTWswTzcxQ2VFZDg?oc=5",
           "sourceName": "울산저널i"
         },
         {
           "date": "2026-12-29",
-          "title": "가자전쟁 발발 후 팔레스타인인 7만 5천 명 사망",
-          "target": "팔레스타인인",
-          "impact": "사망자 7만 5천 명",
-          "district": "Gaza",
-          "severity": "high",
+          "title": "\"가자전쟁 발발 후 팔레스타인인 7만5천명 사망\"",
+          "target": "",
+          "impact": "",
           "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44VlJMMFQ5dFhmVDRrOVBPcTh0RTVpNnJlLUlvdExEMk9jZ0ZpRGRHelFpV21CckVrdHgycHlDMjc3Nm9CVVRneDVhampmV295bDJFSXpjWVRXcGZaTjl0MFJMNDhEZkh4VDNaajZ4ZG9GWUR5?oc=5",
-          "sourceName": "연합뉴스 한민족센터",
-          "similar": 5
-        },
-        {
-          "date": "2026-12-28",
-          "title": "이스라엘, 가자지구 및 레바논 공습 지속",
-          "target": "가자지구, 레바논",
-          "impact": "",
-          "severity": "high",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT0NwVTVnZjR4aExqR3RmUE13NzhyUlVrb2xSMXlZb1VWWEF4NXJBbjc1VDdpREx5ajJHbUdhekVmMkx2T29BNV83LW95ZmpmR1F4ZjkwOTdhYTV4Y3d0ZzdHTHR4VVVOWXNIVkJuWi1CSFFCN1k0TmVyOFRMODlQX1RVVThETVN4SFVKUkRrMWtrZG5JTkE?oc=5",
-          "sourceName": "VOV5.VN"
-        },
-        {
-          "date": "2026-12-27",
-          "title": "이스라엘, 서안 지구 하마스 무장 조직 사령관 사살",
-          "target": "하마스 사령관",
-          "impact": "사령관 사살",
-          "district": "West Bank",
-          "severity": "high",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWUlZMGNWNmZMV0FKVnJ2NTFPWGsyMkE1bFdYekRENF9aNHJweGpTZXU0RGdNLXdtSmhfRUJiZldqSlQzaGhQaEZvQkZLZVptblE0QWlLdmhnR0dFRFhPNmxvbTBaQ3l6aVp0U25ncU1KOFhvb0RscXU2Y2dUM09rV3Y3MGNHaXQ1MFppRjBpd1VlMFJ2?oc=5",
-          "sourceName": "Vietnam.vn"
-        },
-        {
-          "date": "2026-12-27",
-          "title": "이스라엘 공습, 헤즈볼라와 하마스 고위 군사 지휘관 겨냥",
-          "target": "헤즈볼라, 하마스 지휘관",
-          "impact": "",
-          "severity": "high",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTk91ZWk1dGcwbHNxdTJBbGpJY1ItaXN3LVlPMThiM3ZzVm9fZUp5YjlQTjNhb0lkUVVUd0x4T1pRNERnWFMwNmpwT3JJdnNsZjlmOVZtT29oV2p1WU05NlVpVlR3S0w2OFBRWGFpZGlvbkVKNFVfWVd5OXAzVnMyekdtLUc2Q282aTdZd2RLSWZ2RU9uYnNJRWpFTGNLX2hS?oc=5",
-          "sourceName": "Vietnam.vn",
-          "similar": 1
+          "sourceName": "연합뉴스 한민족센터"
         }
       ]
     },
     "korea": {
-      "lastUpdated": "2026-12-30T08:22:29.116Z",
-      "sourceHash": "llm:a72043716e769804",
-      "summary": "북한 김정은이 최고인민회의 등에서 미국의 대외 정책을 비판하면서도 미국 트럼프 대통령에 대한 호감을 언급하고, 핵보유국 지위 강화 및 중·러와의 밀착 노선을 시사했습니다.",
+      "lastUpdated": "2026-12-31T00:18:20.736Z",
+      "sourceHash": "llm:d140f9646e7c9082",
+      "summary": "김정은 북한 국무위원장은 핵보유국 지위가 불가역적이라고 주장하며 새로운 ICBM 부대 가동과 배치 계획을 언급했다. 한편 우크라이나는 러시아에 파견된 북한군 사상자가 7천 명을 넘었다고 밝혔다.",
       "statusSuggestion": "ongoing",
       "destroyedFacilities": [],
       "timeline": [
         {
-          "date": "2026-12-30",
-          "title": "미국의 쿠바 공격에 언급한 김정은, 최고인민회의서 작심 발언",
-          "target": "",
-          "impact": "",
-          "severity": "medium",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45dVFNem5mUzlvalZNSXFkZE5iYVo2WFdoVjNWbmR4Qms4LXkxTl8yMW1NQi1tbVU2YUNxUWJzSjBib0EzUnBUcUprbkNmelF4WFRMaEwyVzZod082WDZXVHZGYjNXSC1vTGdr?oc=5",
-          "sourceName": "SPN 서울평양뉴스",
-          "similar": 1
+          "date": "2026-12-31",
+          "title": "우크라이나는 러시아 파견 북한군 사상자가 7천 명을 넘고 탄약 700만 발을 지원했다고 밝혔다",
+          "target": "북한군",
+          "impact": "사상자 7천 명",
+          "severity": "high",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUaGZUZ3pUdjJObW5SN2tRb1lQQW1vTXZnUGxhVlJoNXJFRXRJc3RMOEJ6aEdsRmxRTVhjQVgyS1pGU3hZekRDSVFNaEZRNS1LZS12ZWdzOGZmZXVGeDI4THhMVWVPaEFZNG1F?oc=5",
+          "sourceName": "SPN 서울평양뉴스"
         },
         {
-          "date": "2026-12-30",
-          "title": "북한 김정은 총비서, 미국의 공격 비난하면서도 트럼프와 훌륭한 관계 언급",
+          "date": "2026-12-31",
+          "title": "김정은은 트럼프와 대화할 여지가 있으며 미국의 쿠바 공격에 핵보유 의지가 강화되었다고 밝혔다",
           "target": "",
           "impact": "",
           "severity": "medium",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5TUhCSWJwSHdNQm80Vm5JeVl3NFNxSGswWVdWZmQzSDJDNHBrNFQ0S2N2TEIxZXg3ZVAyR09zTnZNRnEwQnl5OVVJRkEtSnVnbVA2Si1SaTYzd2N5SHNjc2Y2TGVlNlpvTGfSAW5BVV95cUxQT01YdjBZaUlrc21YVlp6eWZUbmI5Vy1uS00yRkh1M3BGVldDMndtZ0IzdFd1RnRSNUdUejBQX3YwVTlUU0hTQVBpdXpockc0MmhEakk2dXBlTmxxdWZpTHlfdUpVRUFWS2VqMExyZw?oc=5",
-          "sourceName": "NK경제",
-          "similar": 3
-        },
-        {
-          "date": "2026-12-30",
-          "title": "김정은 “트럼프에 좋은 감정 여전”…핵 포기 거부 및 한국 무시",
-          "target": "",
-          "impact": "",
-          "severity": "medium",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XOEdWT2J5MDNWR1lQcXd5VkI3X0R0b1dwNTE1N01weXIyazhQajR6VDdlUEFLZ3FuTjRIS2hjOHMxXzFWU0RkaU9PTGlOMFJkY1JYem1HMVNHN3loSFlrVzhWRVljYXc?oc=5",
-          "sourceName": "M이코노미뉴스",
-          "similar": 1
-        },
-        {
-          "date": "2026-12-30",
-          "title": "김정은의 정세 인식: 핵보유 및 중·러와 밀착 선택",
-          "target": "",
-          "impact": "",
-          "severity": "medium",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rR3JTUll4dm9UVGpLX0JZMUZMb1FhSnVoT1BOUmpySlhoWDh1dVVTdFBVNVBWOGdxMmItV0VsUUFKTGRvemhRTEVOdm5mVW00N1BUSVZHTmZiQ25qdWpDbUVHZEZZcloyWjUxaldfLWRZMGlS?oc=5",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15T0FtZmdGX2RtMzRzOUlEVldsQkNYcWFaVjhzaGpJZTdXSmhsYzF5VVJYcml6SXNwVFE0TkplaWdmZ2FvZUUyVndySUpPOENpTnp1N2R2d3dRcEhvaFMwM1pBN2pDTkljZl9RcDJocXJsV280?oc=5",
           "sourceName": "연합뉴스 한민족센터",
+          "similar": 1
+        },
+        {
+          "date": "2026-12-31",
+          "title": "김정은은 미국의 쿠바 공습을 비난하며 새로운 ICBM 부대 가동을 예고했고 전문가들은 핵 포기가 불가능하다고 분석했다",
+          "target": "",
+          "impact": "",
+          "severity": "medium",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNGROaTJpNkpjZWpxY0F0Y1QybVI2MTlZR1pjT2g1aFh0VGFpUWtLVzB6aC1WVV96VWwtNlVWNXZCUGlvaWs0Ql9XTjFaVmVYMnhzSDc0RVZpWEVVNC10VkJORDdiQ1J0c2xwNDNkNmRwWHVsZmRvMjc2LUMwYS1JQ2JDaTDSAYcBQVVfeXFMTTZnMFFUOXFjMjdxMEJUMmtfNmMtWUZPajIxNjllZXRxVFlha2g0alhnTmpGeUhqYVQxV2dub0E2TFhJTXIxLTJZdFhTSHZVeDhoeEFaTF9HMGlGek0zQWZ4dkFCNjJ5SUVDV1B3eWh1cU1CQlpMd0dhZ2Z1R2JnRUhYb1BVUlhF?oc=5",
+          "sourceName": "VOA 한국어 홈페이지"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "김정은이 ICBM 배치 형태와 시기를 언급하며 핵보유국 굳히기 의도를 드러냈다",
+          "target": "",
+          "impact": "",
+          "severity": "medium",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zNEZQX2l0TXpjbVh0TGlFNXFfRkFtb09Jb1JvbFVVWmJnSktJNFY4MDBFRkxSd3AyQUZJQVZ6TXc4RmZ2WnhLbmFSdW5YRXhUSzBDMWl1bWdBZndwT3hqMklZUFdhaWxp?oc=5",
+          "sourceName": "한겨레",
           "similar": 2
         }
       ]
@@ -345,438 +280,270 @@
       ]
     },
     "taiwan-strait": {
-      "lastUpdated": "2026-12-30T08:22:29.116Z",
-      "sourceHash": "llm:99899b991b74a581",
-      "summary": "미국의 쿠바 공격과 중국의 대만 침공 가능성이 연계 거론되는 가운데, 미국 내 대만군 F-16 전투기 충돌 사고가 발생했습니다.",
+      "lastUpdated": "2026-12-31T00:18:20.736Z",
+      "sourceHash": "llm:2e8f422a5c187bc5",
+      "summary": "미 국방부 보고서에서 '2027년 대만 침공' 문구가 삭제되었으나 합동작전 역량 강화와 군사적 압박은 지속되고 있다. 한편 미국에서 훈련 중이던 대만군 F-16 전투기 2대가 충돌해 화재가 발생했다.",
       "statusSuggestion": "ongoing",
       "destroyedFacilities": [],
       "timeline": [
         {
-          "date": "2026-12-30",
-          "title": "대만 F-16 전투기 2대, 미국 애리조나 기지서 지상 활주 중 충돌",
-          "target": "대만군 F-16 전투기 2대",
-          "impact": "지상 활주 중 충돌 발생",
-          "district": "애리조나",
-          "facility": "미국 애리조나 기지",
-          "coords": [
-            121.14,
-            23.7
-          ],
-          "severity": "medium",
-          "facilityType": "military",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fa3IwVlZkVWdxYXk4cGNqUFlESWEyWVVBNEdFRlZVUTJIZXBuVlBJY0c0bVNCT0JlRFQ5alFUelREU1A4UE8xQnBtbjFzeTZvMjV1SzdXd9IBUkFVX3lxTE50c013bEdGd2lhYWF4OVV6cTRsWWktOF9kd2ltNERWbHk0SGRnek56T0JpUFU1OEZFYmFWWUhobG5DemVaZlJmMS1OdjczQXBuSmc?oc=5",
-          "sourceName": "더팩트",
-          "isEstimated": true
+          "date": "2026-12-31",
+          "title": "미국에서 훈련하던 대만군 F-16 2대가 충돌하여 화재가 발생했다",
+          "target": "F-16 전투기",
+          "impact": "기체 충돌 및 화재 발생",
+          "severity": "high",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rbjc4T3pxOGxMWHZnRHhDVGY1U0R1RnZKZFFJRXlWOE5mVlRTMTBia3pLbWZhSzhCeG1TN2g1a1AtcnJrNXBtTHlaR2p0RktQYWlUY2FVaExaLWp1X19abE0wdm8zbmp2WG81NnZ5dWNWNUFC?oc=5",
+          "sourceName": "연합뉴스 한민족센터",
+          "similar": 5
         },
         {
           "date": "2026-12-30",
-          "title": "미국서 훈련하던 대만군 F-16 2대 충돌로 화재",
-          "target": "대만군 F-16 전투기 2대",
-          "impact": "충돌로 인한 화재 발생",
-          "district": "애리조나",
-          "facility": "미국 애리조나 기지",
-          "coords": [
-            121.0156,
-            23.8712
-          ],
+          "title": "미 국방부는 중국이 대만 무력통일 역량을 강화하고 있으며 미국과 동맹국이 휘말릴 위험이 커졌다고 밝혔다",
+          "target": "",
+          "impact": "",
           "severity": "medium",
-          "facilityType": "military",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBiNDVFaUJQWTk5d0x5cl9iZTdfVTZ0alVPRUN2VHZUWWQzcmdlTmdZcktCcUgtamlPalJXbm8wb2Q3M21EN2s1bVJMZDJTbmp3RUNGQTB3SnR2amxQNElqblpCMDlFRDBvYm1ZbWlhYnNqNDBq?oc=5",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11RnE5Wk5udERjSUlucmRuTHhvUTJKaFlBR2lxamNrRmxrTUxaQkZwOUY1S18yc0tSWmhhQ0lDWXJlNUZEX2lJOXpPbml0bWZOOC1CTE5vVGVVRDFFX0RrQXFORFBNOS1hVWRjcXd30gFzQVVfeXFMTmJqdFNwWk1KYU5YMkotVGdwcDFqZENDXzNCRFJZUmhscmNaSDBUeWxNcUxrekYtVFIyVTEwTmx1XzJrZllZamFINXFxQnRxSnQtTGFuVjRxcGZSaFNOVnR1b0drcnBwS0pDeW13NXBlX01uZw?oc=5",
+          "sourceName": "한국일보",
+          "similar": 1
+        },
+        {
+          "date": "2026-12-30",
+          "title": "미 국방부 보고서에서 2027년 대만 침공 역량 문구가 삭제된 배경에 트럼프 기조가 맞물렸다는 분석이 나왔다",
+          "target": "",
+          "impact": "",
+          "severity": "low",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53b2VvX1lfdFV0S0dFaXYxQ1hJN0hMVDU2bTdETWJvVDhOUTJHYUQ3Y250YVljampmQzdtd2pFYmNFM3I3ZUFoOXZOZVA3ZkNCYUJ2b1hVUWYySlkzZ0RIRS12alhZWV8wSnZjejg2QQ?oc=5",
+          "sourceName": "한겨레",
+          "similar": 2
+        }
+      ]
+    },
+    "us-cuba-2026": {
+      "lastUpdated": "2026-12-31T00:18:20.736Z",
+      "sourceHash": "llm:1bafe79cab247ff4",
+      "summary": "미군의 쿠바 공습 이후 트럼프 행정부가 진퇴양난에 빠졌으며 쿠바 정권은 붕괴 조짐이 없는 상태다. 국제사회의 반발과 함께 관련 베팅 시장의 거래량 급증 등 파장이 이어지고 있다.",
+      "statusSuggestion": "ongoing",
+      "destroyedFacilities": [],
+      "timeline": [
+        {
+          "date": "2026-12-31",
+          "title": "미군의 공습으로 퇴로가 막힌 쿠바 군부의 체제 전환이 더 어려워졌다",
+          "target": "쿠바 군부",
+          "impact": "",
+          "district": "Havana",
+          "severity": "medium",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBycll1T0JVY0ZHN0NBdXN2R1Y2SFlFTnZ1YXNVc290NmxiWkxQc1V5a1pDQXlxN0ZVdlFmYk1FSzFzZnpuMmtCY08ybWZJM2ptX3NYejJRRUpxQQ?oc=5",
+          "sourceName": "한국경제"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "쿠바 공습에 대해 국제사회가 반발하고 있다",
+          "target": "",
+          "impact": "",
+          "district": "Havana",
+          "severity": "low",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMUZRQzFYcG01R2p6MU1zTGtSV21PU3lYR2IxbklTLWYzTW9JLUJUcUpZOTIzUFJVay1yWmFwcVJIekx0X1QwWTFybDQ4TmFfRjdfbUJ5LUowMmdWZXV5TUZIeEdTc25RSXJRMHdB?oc=5",
+          "sourceName": "미디어인뉴스"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "미국의 쿠바 공습 이후 트럼프와 푸틴이 협상을 재개했으나 진퇴양난에 빠졌다",
+          "target": "",
+          "impact": "",
+          "district": "Havana",
+          "severity": "medium",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00NnhqUUphYjlhV1FPYTlQVEtCcGlZT054b3lWeW1XWkNsaW1GN2VtMHN5bTIxRVVKaGZ3cmVjQjNWQl9fc2lfV0dRSU9qZHVGQTQ3SlVhWXYxV2lyN1YzZDQwaDJhTzVjbXd4OXM4QW1rUGZU?oc=5",
           "sourceName": "연합뉴스 한민족센터",
+          "similar": 3
+        },
+        {
+          "date": "2026-12-31",
+          "title": "쿠바 공습은 미국의 위신 하락을 보여준 구조적 사건으로 분석되었다",
+          "target": "",
+          "impact": "",
+          "district": "Havana",
+          "severity": "low",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByZEYxTFpoWl9POV9HZTN5aFpHaGRUOW9Ja0xIb3Q4Mk05RHZxeTktU05TOTQ2UnU2WWtDcjFGZG94TGo5UDFfOTRpUEhVWUxDQUNB?oc=5",
+          "sourceName": "유스연합"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "미 정보당국은 쿠바 정권에 붕괴 조짐이 없으며 공습의 역효과를 우려하고 있다고 밝혔다",
+          "target": "쿠바 정권",
+          "impact": "",
+          "district": "Havana",
+          "severity": "medium",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HYkRWX05GZjJmOGloTnRLZ3FjNGxZX3Q4ZGRZTms4Wl96b3ZCUFdXdl9ZcVR4Q0V4SVhGVC1SVXkwUllvZy1hTzB6ODZyWGFWc29WRUgwcEQ3NDlzVUNvTy10TTN5YVUwdHl1b0FtVQ?oc=5",
+          "sourceName": "한겨레"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "쿠바 타격 발표 직전 폴리마켓의 매수자 중 신규 계정 비중이 3배로 늘어났다",
+          "target": "",
+          "impact": "",
+          "district": "Havana",
+          "severity": "low",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNckVEd3NYcy1iR2s0WmdDc29tMDlTQW9CSnhXWGNBV0RyTF9QODkzemtvMTY0amVFWmVHbm9MRGg0Qy1EM0FNb3ZYanlYc192YmJBSktPa0Z4SUk1NVExTUsxRG9tTVM3UTlLeDlzSEU5MFJsZkx3MTVvTTdSYXNheVg2OS1yZmYyRXFPZFowRTZzZw?oc=5",
+          "sourceName": "GeekNews"
+        }
+      ]
+    },
+    "us-iran": {
+      "lastUpdated": "2026-12-31T00:18:20.736Z",
+      "sourceHash": "llm:c16bdca27a5b42a5",
+      "summary": "미국은 이란의 추가 공습 검토 및 안보회의를 소집하며 압박을 이어가고 있다. 한편 한국의 청해부대 작전구역 확대와 관련해 이란이 반발하고 외교부가 원칙을 밝혔다.",
+      "statusSuggestion": "ongoing",
+      "destroyedFacilities": [],
+      "timeline": [
+        {
+          "date": "2026-12-31",
+          "title": "트럼프는 이란에 대한 추가 공습을 검토하며 30일 저녁 안보회의를 소집했다",
+          "target": "이란",
+          "impact": "",
+          "severity": "high",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vZG9xRTNzWWtLSnk4NzhYSi14VEpwbk5XbHF2QXFHUmFvbGpydE1fSExVR2w4dXNhLVRiNnFfdWx2Z2VTdHEyUVByenVwdE05MzFHbzhyTjRYU0RzN2lYNlNYaHU?oc=5",
+          "sourceName": "매일일보",
+          "similar": 1
+        },
+        {
+          "date": "2026-12-30",
+          "title": "이란은 청해부대 작전구역 확대에 책임을 지라고 반발했고 외교부는 전쟁 불개입과 국민 보호 원칙을 밝혔다",
+          "target": "청해부대",
+          "impact": "",
+          "severity": "medium",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SOWVpWTJJakNzYkUtOFF1X3BGZkRDSzR0TmVoNG5NS2sybndpemdOS1pvUnhtNXZLVlRNMVFERExRRnlpSjAyV3pGLWhRZUtYSE1hTlZDb0dmWkhNOXlYYzVJVjBEVVUwMFE?oc=5",
+          "sourceName": "https://www.sisaworld.kr/",
+          "similar": 3
+        },
+        {
+          "date": "2026-12-30",
+          "title": "트럼프는 이스라엘에서 쿠바에 이란 드론이 있다는 첩보를 전달받았다",
+          "target": "",
+          "impact": "",
+          "severity": "medium",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50YTdwM1VoMXVPeEhndjVDdlVaYmZvRnFkaUZrYmZoNVhnZ3oxMHVLTHBtd0NQT0J3TmszOGpNbzg1aUJ3dTJxdmo2NGM4aUN1bEtjNngxSGcySjlHaUZ5NkFRSUZua1ZWa2x2b24xQ0o3QzBx?oc=5",
+          "sourceName": "연합뉴스 한민족센터",
+          "similar": 4
+        },
+        {
+          "date": "2026-12-30",
+          "title": "쿠바 공습은 이란 공격과는 성격이 다르며 협상이 교착될 경우 미국의 재공습 가능성이 제기됐다",
+          "target": "",
+          "impact": "",
+          "severity": "medium",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1PUmQ3aE8zWEdfcTVxWGpIV0djYnN0N1pVcE9FOEtDd3lLYUJ1MS1pUDVKejl2eGRxSHlUVVFrNjdIUlpHY3c?oc=5",
+          "sourceName": "매일경제"
+        }
+      ]
+    },
+    "yemen": {
+      "lastUpdated": "2026-12-31T00:18:20.736Z",
+      "sourceHash": "llm:71494e51da55749c",
+      "summary": "예멘 내전이 재점화되면서 인도주의적 위기와 피란민 확산이 심화되고 있습니다. 후티 반군은 사우디아라비아의 발전소와 에너지 시설 등을 타격했다고 주장하며 추가 공격을 예고했습니다.",
+      "statusSuggestion": "ongoing",
+      "destroyedFacilities": [],
+      "timeline": [
+        {
+          "date": "2026-12-31",
+          "title": "예멘 내전 재점화에 기아와 피란 확산되며 인도주의 위기 심화",
+          "target": "주민",
+          "impact": "기아 및 피란 확산",
+          "district": "예멘",
+          "severity": "high",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VblFKbjMwVDR5Z3NPN3pLM0I2X0xYeTRkVEx5ektWU3ptSm5ZVUJ4cmtXS1hZUm1yYl9qMmp5bW42bkIzTElzbVN6eDNNWVNNbXIzVlVjY9IBXEFVX3lxTE5FcXJOMVk0QmhYNFZuWm1jN0FITk1xQjBDNHRVbW11SzYzUTRlMUdvNmN3eDBHNWp3VHFCa3UtY0V4SG5QVFh1Mjg5WHZoQWtES290cGEwYjNtT19V?oc=5",
+          "sourceName": "토큰포스트"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "후티, 리야드 발전소 등 사우디 기반시설 잇단 공격",
+          "target": "사우디 기반시설 및 리야드 발전소",
+          "impact": "",
+          "district": "리야드",
+          "facility": "리야드 발전소",
+          "coords": [
+            44.39,
+            15.35
+          ],
+          "severity": "high",
+          "facilityType": "power",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqQ1VuUFJkMXM2QTl0UkhTTmNucUtRSUJ2TmtFODgwbkR3eFUyYkVvM3lnTGtjOUhJc1BQTWp3QVozY0ZyRW84TjVZR20wY0NKYmRKdjBNSkNaMlFrYnBja0MwV01GWTM3djd4TWdhTFkxMHlBV1HSAXZBVV95cUxObGNCNmEzQklIVUpFXzBNX2hNRFR5cUltWHFaM3ROS09RXzdneEV3c29TMzJON1E3OURMVlFnd2NEY0x3SS16a2lBd2ZRZHF3SnMwc3N5MEpnTldRUHlROFpyVk9qOFBYWjMxVUtkOGU2S3U5R2V3?oc=5",
+          "sourceName": "MBC 뉴스",
           "similar": 1,
           "isEstimated": true
         },
         {
           "date": "2026-12-30",
-          "title": "미국 국방부, 중국 대만 침공 관련 합동작전 역량 강화 언급",
-          "target": "",
+          "title": "후티, 에너지시설 등 4곳 공습 및 추가 공격 예고",
+          "target": "사우디 에너지시설",
           "impact": "",
-          "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVWDhhYjBwOGpCdHVYUmNGSFgyR3pNcE10NXhqU1N2NUp0dzJWWERjSGhqcVhuVmt0Z1ZweG40Rl9FRXBIcmRiMTU5SFJaMzB3?oc=5",
-          "sourceName": "블루밍비트"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "미국 쿠바 공습이 중국 대만 군사행동 명분이 될 수 있다는 관측 제기",
-          "target": "",
-          "impact": "",
-          "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85bi1tWEZId1A3aHdDN0lKSnRBeG5BZXgyWmJOczhadmNURW9VTjFscVpQZ1Y4dnlaUVJnTlpHeGFjTXZIOHlna1BQZ1pYel9Nelp5MzkxazLSAV5BVV95cUxQNG00QlBmbnhsR2Zsd1ZZY1VPbDBHY2I0dkt4MTBOWktSR1Zia1pnNkdtdk8zcVZ6UXRGWS00b1JJSGYzbUw5ZVNaSi14eFFrOEg4dEpNQXg1MDlhUk5n?oc=5",
-          "sourceName": "토큰포스트"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "미국 전문가, 중국 대만 침공 시 글로벌 증시 충격 및 엔비디아·애플 직격탄 경고",
-          "target": "",
-          "impact": "",
-          "severity": "medium",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ONXMwbGVxaHFXTm52ZHBtOEN6UWNJNkd3ZnNjZU4wbjFQczVCYzQwUjVrMWhHTHFtX1ZyUmpqZEhEeXpmMXNRZ1B4RF9LQ1VEcENjY0RrTUJFRWpiVEE4a1dkMWRFcXFGQW5UV0loSkXSAXRBVV95cUxQZ1lGZ2s3RV80eW1qUHU0UTNzTFpmdjNDY1dGaFlQanJYa0VTTlA5ZlUxdExVRGtsOUpkUjBUOU5IanhiVEhwcVJlc0duOWNiLU5sTG4yYm9BNER6SkpnZ1ZZOFl2NXJZOWZobE1wbU4yWjBzTw?oc=5",
-          "sourceName": "연합인포맥스"
-        },
-        {
-          "date": "2026-12-29",
-          "title": "미국 쿠바 공격에 중국이 강력 규탄하며 대만 침공 명분 관련 반응",
-          "target": "",
-          "impact": "",
-          "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hUlRteGZoNW9LTm1tS2ZtMzJUTkN3TExGUmJ0QXRuenBSb19ab3Jsd09qd0NQZVJqR3NHLWVEWkU1VDVpeEpIVjNlZWU3VGhKcTRhU1k0SHBheGdlcUpkcGI1QVZCUXh6U3dFR1lZMnRzVS1w?oc=5",
-          "sourceName": "연합뉴스 한민족센터",
-          "similar": 6
-        },
-        {
-          "date": "2026-12-30",
-          "title": "트럼프의 쿠바 공격 및 대만 관련 발언으로 대만 내 불안 고조",
-          "target": "",
-          "impact": "",
-          "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb0hPb2VlNnRacThqdTFQYVpocUZib19reUhrd1dRMTVxVWhGaHZjZ2s5WmNETy10bi1hYld2emJlaS1lTFJONkpnM1AwNVRZS3dQR2hMMHpHUHk5WDZzZW50anNvWnphVjk2S2QwZDhDNlltTnlUWFZpbHI0ZW5kMUxR?oc=5",
-          "sourceName": "아시아경제"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "미국의 쿠바 공격이 중국에 세력권 분할 메시지이자 대만 침공 명분이 될 수 있다는 분석",
-          "target": "",
-          "impact": "",
-          "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MRXhiN09uYUI3QmRrSHdxS0FRXzdVRHpUMUhOTmx0bldCSmJrQXVFREhCWmN4Mm1IYjZUdVlfRjBST3NuSnM4MUYwSnhkQlNjVzNPVTlRbUh5bmItM3F6U0t0MWtfZHBabnNJUDdXOVVwejFV?oc=5",
-          "sourceName": "연합뉴스 한민족센터"
-        }
-      ]
-    },
-    "us-cuba-2026": {
-      "lastUpdated": "2026-12-30T08:22:29.116Z",
-      "sourceHash": "llm:0f9ff305f572fb58",
-      "summary": "미국의 쿠바 공습을 둘러싸고 UN 안보리에서 공방이 벌어지는 등 국제적 갈등이 확산되고 있으며, 아바나행 항공편 취소와 각국의 규탄 및 반대 시위가 이어지고 있습니다.",
-      "statusSuggestion": "ongoing",
-      "destroyedFacilities": [],
-      "timeline": [
-        {
-          "date": "2026-12-30",
-          "title": "쿠바 공습 이후 긴장 속에서 한인회 등 동포 안전망 가동",
-          "target": "",
-          "impact": "",
-          "district": "아바나",
-          "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mUXhxOWFlM1RoalBYeU9kV2xfQjZlODE3X2Uya0VXdGNFU1FoQ2NGNjlqZFBsbUtOSmloMnRtVWJPcEhTLTV3Znh0VDZVOVhKcTZER0dUWEJhMWVhOTAtc2UwcU9DMHhESzUwQ0lJaUt0WFZJ?oc=5",
-          "sourceName": "연합뉴스 한민족센터"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "미국이 쿠바 내 중국 정보시설을 이유로 공습하면서 미중 정면충돌",
-          "target": "",
-          "impact": "",
-          "district": "아바나",
-          "severity": "medium",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1b2ViOHJIVGNTTlpjRGVnLXFEdmFKSEl4VzBld21iNDBsTDVhY2xFWUlLQ3RNaGdBeUctMnlMTVlhU0VuMXV2N0l3MWxGdm5aNFZ4WmZtVWhTby1rREhUVlpsOFdUX1NyNjJQUy1sY25mZFlt?oc=5",
-          "sourceName": "연합뉴스 한민족센터"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "에어차이나, 미국 쿠바 공습 여파로 아바나행 항공편 운항 취소",
-          "target": "아바나행 항공편",
-          "impact": "운항 취소",
-          "district": "아바나",
-          "coords": [
-            -82.37,
-            23.11
-          ],
-          "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KMEJWNFNJbU9PbzRWSndxSHBSZ19UczBwMlZ3QXloNElDbF82Z3B6SFc2Sm5ZZURSZ2gzRHFVVHdkcUUxUzVSZkhNMWN6cXpsTGRtY3NSdFZZNTVHblp2UUNIX09RbEdMQkhVcTFlRdIBc0FVX3lxTE95MzZpbWdaNlVVZXc3akJJNy1TSkdyZjRWSmdsR2pxSEVoenpjUjJ4Rll1LTlBZVpZNzBiaWFjc05LbEVMQk05ODc1RHNpTmdvU1NNN0hGalRaU1pBOTgyZDJPR1pFZGVCTUFsM2cxcEMzNzA?oc=5",
-          "sourceName": "대전일보"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "미국 전역에서 쿠바 공습 반대 및 철수 촉구 밤샘 시위 발생",
-          "target": "",
-          "impact": "",
-          "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGSlJlZl9LanhkMmhQT3pqN0ViZjJ6LVRNMEN0TnNNVlpEdmlGU29UMWN6ajN0dVJzdGFmNzR4MTdob2R0cTFzUENaaW1Qc1VuT21zbDB3bE8tSTlFSFNqaWFwajJuQWk5TEwwWFVtSQ?oc=5",
-          "sourceName": "대전일보"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "UN 안보리 긴급회의 소집, 미국의 쿠바 공습 규탄 및 긴장 완화 촉구",
-          "target": "",
-          "impact": "",
-          "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zRktncEdJeXc1eXJGRXpNaFJjRV9wSFVoOVUwY3ZHMWNrZUhwM2dnRG5QSFluWjU1elIxM05MSDlZeFV5OUVnLTlJWTl4UVU4TGJ3b2NJajdCNTk0ZC1XU0VsdmNyM1YzSzZvd3ctamE4cFNl?oc=5",
-          "sourceName": "신화망",
-          "similar": 2
-        },
-        {
-          "date": "2026-12-30",
-          "title": "UN 안보리 긴급 회의에서 중국과 러시아가 미국 규탄, 미국은 쿠바 공격 정당화 주장",
-          "target": "",
-          "impact": "",
-          "severity": "medium",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kZlE0RU9DNU9oUXVGcjRsb3hNQk5FLXR4LWFFQlJFeTI1WFA5M2M5aFZDQldEamItOGZvaGpfLTZwa3dxQ2VFRFRmWHNXX0U2a1pWZllETGxjNkxXMWfSAWNBVV95cUxNZVZWYmk5OU94Z2lGU3hxckgyS2xGcmNTS0xWMFVySlU2SkNZTUpCcUdETEFUM1RfZ0hkOEt1dlNmcGJDZVBaNmlqNWUxY3ZxWFlCUnFFR1p3QUFuSzd4NnoyS0k?oc=5",
-          "sourceName": "BBC",
-          "similar": 2
-        },
-        {
-          "date": "2026-12-30",
-          "title": "공습의 여파로 쿠바 민주화 세력이 먼저 타격을 입었다는 분석 제기",
-          "target": "",
-          "impact": "",
-          "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lUmxjaGVSbm9wNndIQ0JnMmtxbFBWMmZYaWNpa1hUbnVNVkFGeDJsSzVNcjF5Z3ZFZWVqSU1ERlNCRC1kVUxaV0ttWW13TGNsa0dR0gFTQVVfeXFMTmVSbGNoZVJub3A2d0hDQmcya3FsUFYyZlhpY2lrWFRudU1WQUZ4MmxLNU1yMXlndkVlZWpJTURGU0JELWRVTFpXS21ZbXdMY2xrR1E?oc=5",
-          "sourceName": "서울경제"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "시민단체, 미국의 쿠바 침공 및 파병 연장에 동의한 지역 의원 규탄",
-          "target": "",
-          "impact": "",
-          "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WcUxUcHJMSDBlUHlvak9NcC1jMGwtVmxCb2NZc3F6V2JkSmlRQ0ViTlg1RldYb0o3cWR1VmlFRjFqUzlnSmdyVGpmZGhKbXVGRHdqeTk4QnUzT3pJLU85MVVlSW5LbHV1MWdDMi1pWHZJVmRwT3RfetIBeEFVX3lxTE5WcUxUcHJMSDBlUHlvak9NcC1jMGwtVmxCb2NZc3F6V2JkSmlRQ0ViTlg1RldYb0o3cWR1VmlFRjFqUzlnSmdyVGpmZGhKbXVGRHdqeTk4QnUzT3pJLU85MVVlSW5LbHV1MWdDMi1pWHZJVmRwT3Rfeg?oc=5",
-          "sourceName": "뉴시스"
-        }
-      ]
-    },
-    "us-iran": {
-      "lastUpdated": "2026-12-30T08:22:29.116Z",
-      "sourceHash": "llm:a80ade30ec185303",
-      "summary": "미국과 이스라엘 당국자들이 이란 군사작전 재개 가능성을 검토하고 있으며, 페르시아만과 호르무즈 해협에서 유조선 피격 및 미군의 이란 드론 타격이 발생했습니다.",
-      "statusSuggestion": "ongoing",
-      "destroyedFacilities": [],
-      "timeline": [
-        {
-          "date": "2026-12-30",
-          "title": "트럼프의 군사 개입과 쿠바·이란 압박에 국내외 반발 확산",
-          "target": "",
-          "impact": "",
-          "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zbmVSa1poNzBKdm9OZVJCZ2kzRDhZOHdJODM5Z0lFdFBCLWVsSlZBd1F0S3pvcnc3NzZqZzdIZVpOck9xM3p5N21jc05LdEJWeU1xbFVQWUtvX1RZcWN3aWtnM0RLNElhaGVsdG9ZbHo0Zw?oc=5",
-          "sourceName": "중앙이코노미뉴스",
-          "similar": 1
-        },
-        {
-          "date": "2026-12-30",
-          "title": "미국, 이란 공격 재개 가능성을 수주 내 결정 검토",
-          "target": "",
-          "impact": "",
-          "severity": "medium",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLVFDZ3pZUW9BcFF2WUlHZ0RMTGdCUmZBSjE3aHBWOVRfd3ZwMUQ3VExSaHp1VWpocnFfajFtTnR2Yi1tRF9fM2RxLUNmTXd0M1JMXzdhQzhJZ3Z3RDVHOXRHU2VWa2tUNGJhUnBpVEVsblBvdU1yVEVKWDNMcVVwOER3Y3J2dl8xelRSSw?oc=5",
-          "sourceName": "YTN 사이언스"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "이란, 한국 등의 우회 파병 논란에 공식 반발하며 경고",
-          "target": "",
-          "impact": "",
-          "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1OTTNXRUh6NndaQzg5SnFSUm44aWs1VWZqbE1FNXlRM3VKcTNncGRIYlF3bG1ZWmtCengw?oc=5",
-          "sourceName": "Howl.Link",
-          "similar": 2
-        },
-        {
-          "date": "2026-12-30",
-          "title": "미국과 이스라엘 당국자 회동, 수주 내 이란 군사작전 재개 검토",
-          "target": "",
-          "impact": "",
-          "severity": "medium",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sOU9DbkhlZFIySjg1S3hDbnpCRDlXMU5TUVprWVg5VUdjeEpEdkd1eDFlb0VUdkhueE1WS1k1b2ZUR1kxTmtlLXNwYTQyTUpXX0Z1cjNidUFoeEN3WkpsUVpIMVRDMlhYOXFV?oc=5",
-          "sourceName": "SPN 서울평양뉴스"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "이스라엘에서 쿠바 내 이란 드론 관련 첩보가 트럼프에게 전달됨",
-          "target": "",
-          "impact": "",
-          "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50YTdwM1VoMXVPeEhndjVDdlVaYmZvRnFkaUZrYmZoNVhnZ3oxMHVLTHBtd0NQT0J3TmszOGpNbzg1aUJ3dTJxdmo2NGM4aUN1bEtjNngxSGcySjlHaUZ5NkFRSUZua1ZWa2x2b24xQ0o3QzBx?oc=5",
-          "sourceName": "연합뉴스 한민족센터",
+          "severity": "high",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zb2JhelpNYTk1WTZuLVlzaVBXby1mMWtHOHU0c3ctd252SGY0QktjVmd6MkhVQ3FBeDZQTlNXbXg5REhjd1Y2SDBCR0Z6TEd5Wk1HclpsNjdZOW44R0xNNFQxZW9TdVJTaTQ2NWRJU2hWMjA?oc=5",
+          "sourceName": "한겨레",
           "similar": 3
         },
         {
           "date": "2026-12-30",
-          "title": "미 의회조사국 보고서에서 이란전쟁 등을 둘러싼 한미 간 이견 언급",
-          "target": "",
-          "impact": "",
-          "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmY29rQUZLSk1ySjM1cVNqbGQ2MUNzVXNlaktqTHBINjQwNG15OUc5YllFanl6a0Y0ei03ZG0xa0tkV2hMRHpoUkJISDNXbDVITzJwOG1UTjhHQ09ZWGVucWxiYTFEdnVCbGx0MElPbV91UQ?oc=5",
-          "sourceName": "중앙이코노미뉴스"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "미국과 이스라엘 안보보좌관 회동, 이란전 대응 방안 논의",
-          "target": "",
-          "impact": "",
-          "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWLUZhTDZCdzd0MGEwWDZNcy1UWjhrXy1SX2hjYmZqZlZjS1AwMGRCU3FWWktQUHVPcUFvV1NCQjZkR2JDdkE3MTFkNS15dmpRdlVJc00yTkJ6VUJabTVFV3BONjNocTgwekROb19fSFdDMklxSUM0MtIBeEFVX3lxTFBWLUZhTDZCdzd0MGEwWDZNcy1UWjhrXy1SX2hjYmZqZlZjS1AwMGRCU3FWWktQUHVPcUFvV1NCQjZkR2JDdkE3MTFkNS15dmpRdlVJc00yTkJ6VUJabTVFV3BONjNocTgwekROb19fSFdDMklxSUM0Mg?oc=5",
-          "sourceName": "뉴시스"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "호르무즈 해협과 페르시아만에서 유조선 4척 피격, 미군은 이란 해상 드론 타격",
-          "target": "유조선 4척",
-          "impact": "잇단 피격 발생 및 미군의 이란 해상 드론 타격",
-          "district": "호르무즈 해협 및 페르시아만",
-          "coords": [
-            56.4,
-            26.6
-          ],
-          "severity": "high",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PZnRIMFNaLXdNWWVXdlREWjNmQWxTSVRzb2RWWGlTUXMtZDByMnV3dHYyd1VHWWk1U0J4T0tzeFNLSmp2ZjhndUVNYUNLQmtMQXdNd1dfbnJsb0nSAV5BVV95cUxOWGU1MHJHTUZqOHJHOW5WYTNPeFZ5MXN2SUxKVndGYkg1QmZqS2pzTjk4OXgzVjVRRDVERE5FUWZPZWRiMEx0aklfZG1FOFNVTGJrUUN4anNxUlVrOGhR?oc=5",
-          "sourceName": "VOA 한국어 홈페이지"
-        }
-      ]
-    },
-    "yemen": {
-      "lastUpdated": "2026-12-30T08:22:29.116Z",
-      "sourceHash": "llm:d09cf4e4457f886c",
-      "summary": "예멘 내전이 재불붙은 가운데 후티 반군이 사우디아라비아 시설 등을 상대로 공격을 가했다고 주장하며 사상자가 발생하고 있으며, 국제사회에서는 이를 카리브해 사태와 연계해 비판하고 있습니다.",
-      "statusSuggestion": "ongoing",
-      "destroyedFacilities": [],
-      "timeline": [
-        {
-          "date": "2026-12-30",
           "title": "후티 반군, 사우디아라비아 항구 7곳을 전쟁터로 만들겠다고 위협",
-          "target": "사우디아라비아 항구 7곳",
-          "impact": "공격 위협",
+          "target": "사우디아라비아 항구",
+          "impact": "",
           "severity": "medium",
           "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMjZlbUJ4bTBNc2szMEUyMzdwMkI4Tlk1VUoxNjdzNEpvT3JKTUR4QjE4TjNGS0YyZUotV2ZxaDlDd3puRTVRMXhCQUVQTUhud0l5TFRCb3RsSmV1V2hHZC03ZW4wdmN5ektJNVFuTHplb01EV0VyTWRvTVlDR2xEVVdmWUphNmU3RktR?oc=5",
           "sourceName": "Vietnam.vn"
         },
         {
           "date": "2026-12-30",
-          "title": "유엔 美대사, 쿠바 공습을 '카리브해 후티반군'을 막기 위한 행동으로 규정",
-          "target": "",
-          "impact": "",
-          "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNElvRjU2elJHVl93YjhXNkNVM3IzVlh4ZXBiZ2pZZTRTYlNRUEN0UGRxcm5vaEc2NVpFZG1WeEs0eG1CZ0YyeDNRSTZaOVdCOGV0Tjd0TXpIeEthY2czeXNFMUhmRk1DZTNlek1oMHhiTGJWYlExZGhheWFkVVVWcUVR?oc=5",
-          "sourceName": "아시아경제"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "후티 반군, 사우디 에너지시설 3곳 공격 및 아브하 공항 운항중단 주장",
-          "target": "사우디 에너지시설 3곳, 아브하 공항",
-          "impact": "공격 및 운항 중단 주장",
-          "district": "Abha",
-          "facility": "아브하 공항",
-          "coords": [
-            42.5044,
-            18.2164
-          ],
-          "severity": "high",
-          "facilityType": "airport",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iYXdKUVJ2RWJUMTFRM0VDekVlaXZSYTRMWUtCOEEzcVF2aGI5WGt2ZmFNa0dHRUZUY2ZnUHB3X2pQV3o3TmhPQzlnQ3lWYm9ZcGsyRUZSYkFBOG5LakhFMzMwSVhkU0diYWV0eXJsRWxqbVNh?oc=5",
-          "sourceName": "연합뉴스 한민족센터",
-          "similar": 1
-        },
-        {
-          "date": "2026-12-30",
-          "title": "쿠바의 외교 관계 단절 선언 및 안보리 회의에서의 카리브해 후티 공방",
-          "target": "",
-          "impact": "",
-          "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GLWVNaXd2VFRIMTR1a1JSSkx0bmdxSVV0ZFBvYVpvcy1BWXdEdTdzNGktXzZsaWQtZTRFaVBibG5aYTRNVk82REQ0NWpDSDdSOHNrZTNn?oc=5",
-          "sourceName": "위키트리"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "후티 반군의 모카 공습으로 사망자 최소 35명 발생 주장",
-          "target": "모카 지역",
-          "impact": "사망자 최소 35명 발생",
+          "title": "후티, 모카 공습 사망자 발생 주장",
+          "target": "모카",
+          "impact": "사망자 최소 35명 주장",
           "district": "모카",
           "severity": "high",
           "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pNlU1UHhhbjBVVElLUnpIZTJmVW5ERUlySWY0VnMwTXJJWExKdTB0Z3lZUTZXSE5FbER3dThuVk0wZkFjRDhOSmJlREZxV1NaeXc2VUc2MWbSAV5BVV95cUxPeUxjR1BKUVlMTWpxMFI3cVU0eG5IUkR3eDlpR216WEotbHlBZmRzVHVKLWJQd01saU9aZlp3WjB1MzRpalFDeVA1TWd3SURDSWR6S2lJdHhYeENzeXpn?oc=5",
           "sourceName": "토큰포스트",
           "similar": 1
-        },
-        {
-          "date": "2026-12-30",
-          "title": "사우디의 후티반군 대응력 한계 지적 및 안보 관련 칼럼 보도",
-          "target": "",
-          "impact": "",
-          "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xQ1YwSlZTb3VadGJlbUgySTRsLUFfZnptRWNlNDBQRGlLbktZdDRoUlJXLW9vRVBSbG9MOWdjU2E0R0xIQkp1ZVVGeVNjVkVaSDhES3BmTTlaY3VkOHdqcG1MOUxJLUZTVHVR?oc=5",
-          "sourceName": "주간조선"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "예멘 내전 재발화 속 후티의 사우디 공격으로 28명 사망 주장",
-          "target": "사우디 공격 관련 피해 지역",
-          "impact": "28명 사망",
-          "severity": "high",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfX2tQRG5pX3M0S0sxLWVBZTRCblQyRUlhdkxXTzFMR1g4QU5nWlFvWkxmYnhUaXNTNmhRZHdpSHpZZVZMb3hMUGh3WWR1R2ZlaGVIY0tnd3lLdG5sU3dKNXZFaWlpLTFYZ1JrLWRpdXNENFlp?oc=5",
-          "sourceName": "연합뉴스 한민족센터",
-          "similar": 2
-        },
-        {
-          "date": "2026-12-28",
-          "title": "후티 반군, 사우디 발전시설을 향한 4차례 공격 감행 주장",
-          "target": "사우디 발전시설",
-          "impact": "4차례 공격",
-          "severity": "medium",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RMDdqTFdYZVlwclR0Q0FGal9YYmZ6N2RNSjlhNy1QWEFuMVNzSXhfV0NJZy1BWXdjbndBNF9aTzgyWDU0N3NYZUNzRTI5Yl9oR19WNU51Mjk4RlpaMWVLeUFxUmlfM2ZSOFRKbHZmcw?oc=5",
-          "sourceName": "채널A",
-          "similar": 4
         }
       ]
     },
     "syria": {
-      "lastUpdated": "2026-12-30T05:28:43.242Z",
-      "sourceHash": "llm:821f13ffa0b7bd84",
-      "summary": "시리아 내 미군 철수설과 이스라엘의 포격 등 군사적 긴장이 지속되고 있습니다.",
+      "lastUpdated": "2026-12-31T00:18:20.736Z",
+      "sourceHash": "llm:5c14c388b7a5149c",
+      "summary": "미군이 시리아 내 전략 기지에서 철수하고 있습니다.",
       "statusSuggestion": "ongoing",
       "destroyedFacilities": [],
       "timeline": [
         {
           "date": "2026-12-29",
           "title": "미군, 시리아 전략 기지에서 철수",
-          "target": "",
+          "target": "미군 기지",
           "impact": "",
-          "district": "Syria",
-          "severity": "medium",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uQ0hoT2xua2xpalhZZnVFbVhnR1k4YnlOSDNzVVdVMjR4OVlrY3NhX1RHNjR3anZwZVhEa01WS0NDUmlYOG5kTmVWM0dxdDhtQ3dVSEVqYUlKcVhhd21jQU9HbHZ5T1RCMDdNek00Q3pLUHRub2IwYm0xUHJVUQ?oc=5",
-          "sourceName": "Vietnam.vn"
-        },
-        {
-          "date": "2026-12-27",
-          "title": "이스라엘, 시리아 포격",
-          "target": "",
-          "impact": "",
-          "district": "Syria",
-          "severity": "medium",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNckt5eEZUOUJYdzF3V1dieXZJM3FHTWJUS05nS0pIWUdNa0pWM0tDTzRqUlJjb25yZ0dJNEo4MTE3SXVGblRQRmZ5NFUtNDRseEg4OHdxSVRHMFppREdaX1UyalYyUjYyRnpHTDE0anhkUFVpRHRTRjVlcUhhNDBkNmxvTzRwVTlQVlpIT0R4aUxmeU4y?oc=5",
-          "sourceName": "Vietnam.vn"
-        },
-        {
-          "date": "2026-12-27",
-          "title": "이스라엘 총리, 시리아 내 미군 철수설 부인",
-          "target": "",
-          "impact": "",
-          "district": "Syria",
+          "district": "시리아",
           "severity": "low",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR3lvT2VGLTQzN0R2X2hhck1jTHM1X1ZudU1FVFNHYVJuODhsSUk5QnRfN1Z6Znh2QjFEb2dzRGpFdTZkbG5iRTlGYi13SV8ybHZreG14bFBvcHU4SklGUW96S01XZU10SDRVZVcxNndMcVcwckJNUnUtbXdRTG5qdnlLcTEwcUVoTVVNY3g0X2ZZSm9HNWxz?oc=5",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uQ0hoT2xua2xpalhZZnVFbVhnR1k4YnlOSDNzVVdVMjR4OVlrY3NhX1RHNjR3anZwZVhEa01WS0NDUmlYOG5kTmVWM0dxdDhtQ3dVSEVqYUlKcVhhd21jQU9HbHZ5T1RCMDdNek00Q3pLUHRub2IwYm0xUHJVUQ?oc=5",
           "sourceName": "Vietnam.vn"
         }
       ]
     },
     "libya": {
-      "lastUpdated": "2026-12-30T05:28:43.242Z",
-      "sourceHash": "llm:82cd54be338f035f",
-      "summary": "리비아 내 통합 군대 창설 논의와 사담 하프타르의 군 사령관 임명을 둘러싼 정치적 갈등이 지속되고 있습니다.",
+      "lastUpdated": "2026-12-31T00:18:20.736Z",
+      "sourceHash": "llm:da4aacaa946ce83f",
+      "summary": "리비아에서 동·서부 통합과 군사 지휘권 이전을 둘러싼 정치적·군사적 갈등과 논의가 이어지고 있습니다.",
       "statusSuggestion": "ongoing",
       "destroyedFacilities": [],
       "timeline": [
         {
           "date": "2026-12-24",
-          "title": "리비아 독립기념일 75주년 기념 동서부 장병 합동 훈련",
-          "target": "",
+          "title": "리비아 독립기념일 맞아 동서부 장병 훈련장 참여",
+          "target": "장병",
           "impact": "",
-          "district": "Libya",
           "severity": "low",
           "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FUjJaWW95VDcwdEtZeGdpcHRYcDFkSDY3Um9OV3BZOHFONzB2cGV3RE9HSm5sam11cnZHU0JyWTkyZDZRaXYwNFNpWHBtZ1ZZNEx4UUNyYVhBUXItUnMxTDJKd1N2aVFEYXVCNldn?oc=5",
           "sourceName": "디펜스투데이"
         },
         {
           "date": "2026-12-21",
-          "title": "사담 하프타르, 리비아 동부 신임 군 사령관 임명",
+          "title": "동부 리비아의 새로운 군사 사령관 사담 하프타르 인물 조명",
           "target": "",
           "impact": "",
-          "district": "Libya",
+          "district": "Eastern Libya",
           "severity": "low",
           "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMzVHQ3NfemVMeGxLcjZaYlh1VTBERkdpak9aSjFGenVVT2FTcEhKVzJMWFhOYnk4SHQ4VENNVzZSdEVxbGZNMlVTOVJJbWwtSXV5OFU3NjRmMU9jOU4zM0NBWldVb3VOOWVRWVFHanJQZERMLVB0ejVzRHNSWnZRQjJGSUNFS1dsRks0cTZ0Q1FJTUJtdEhJVkkxY3JxMmd4YmtSa1Z30gGrAUFVX3lxTE9DTlA2dFhOTzNWWlM4TGFTT0xib3NlWnQ1TFZTZTJDS1ZFU3lPSEp3RHRLNlNJMUtkZk0zZkx4RHN0azlleHJtcmNhZFNWUUVNQkFWUHBCNy1SR285aGgzc1ZQWFNpOTNKNW5aWExURkNNYkZMdmFMQTl6UzVJWnNvTXpEWW8xUmU0Q1pwZlBGNUdPaUQyR29xcVdnQnNoZldPV0xTdTdZcDFXOA?oc=5",
           "sourceName": "Al Jazeera",
@@ -785,7 +552,7 @@
         },
         {
           "date": "2026-12-25",
-          "title": "리비아 통합 군대 창설 가능성 논의",
+          "title": "리비아의 분열 극복 및 통합 군대 창설 가능성 분석",
           "target": "",
           "impact": "",
           "district": "Libya",
@@ -795,12 +562,23 @@
           "originalTitle": "Can Libya overcome its divisions and build a unified army?"
         },
         {
-          "date": "2026-12-23",
-          "title": "리비아 최고국가위원회, 사담 하프타르 임명 거부",
+          "date": "2026-12-25",
+          "title": "리비아 동부 사령관, 아들에게 군사 지휘권 이양",
           "target": "",
           "impact": "",
           "district": "Libya",
           "severity": "low",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdTJjbF9wMHBQemNRdThkU0ltMll5b2J2cWlfbzMxN01CTzZIREc4OHhIaXRYa2dyNUtaNjRweTlMZ1pFUEtJVDJEbno2UDZFUC14ekVaZ3hRb05iZ0hmNEdOT05KYnd2QjlETUxvdEpCTEV2aWZrNy1QM0kyeGRPTXI0TEhvVnhpTFJ6dl9OV1dZRHRfWUtWbTVBZjh6UdIBowFBVV95cUxPa2twbWJVbXc4a0FjV2RFQW92QXdlWU9FMlFidHE2VXZZUDNUSlp6TDhJM3BJTmZFOWlSaF9WSUZySEdiN19mQ3lvQjhudlFjZFZRSXllQ0RqWGVfU044TmgwUXpLSnhtZy1wQ095WnFHaGRYSW94a24xYzRXX0hVVXVPc29PdU9rMVJXZUxwZXV1a0JxdVpOTHZCSkJENGJ5MUNz?oc=5",
+          "sourceName": "Al Jazeera",
+          "originalTitle": "Libya’s eastern commander hands military command to son in succession move"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "리비아 최고국가평의회, 사담 하프타르의 군 참모총장 임명 거부",
+          "target": "",
+          "impact": "",
+          "district": "Libya",
+          "severity": "medium",
           "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYmxVNUxhVWRVRGR1LVRMNThrZDY4NnZZeVRnWmx5TXZoRmx2WlEwY1NOV1Juelk1ZjdKZ1hNM0FwNERMVmNZcWN6dGRvVGJlSk1oeHp2WUFtYll3Tl9BaVBGMDNQeGw4V3kwWi05a1BpSE9wcnlfbG9qUFNKSE9xcA?oc=5",
           "sourceName": "3News",
           "originalTitle": "Libya's High State Council rejects Saddam Haftar's appointment as army chief",
@@ -808,7 +586,7 @@
         },
         {
           "date": "2026-12-20",
-          "title": "미국의 리비아 군용기 판매가 통합에 미칠 영향 분석",
+          "title": "미국의 리비아 군용기 판매가 라이벌 세력 통합에 미칠 영향 분석",
           "target": "",
           "impact": "",
           "district": "Libya",
@@ -820,56 +598,79 @@
       ]
     },
     "tigray": {
-      "lastUpdated": "2026-12-30T06:19:58.892Z",
-      "sourceHash": "llm:fced4585e9037a7b",
-      "summary": "에티오피아 티그라이 지역의 교전 확산으로 난민들이 기아와 위험에 직면해 있으며, 라마 지역의 드론 공습으로 민간인 사상자가 발생하고 구호 식량 지원 중단 우려가 제기되고 있다.",
+      "lastUpdated": "2026-12-31T00:18:20.736Z",
+      "sourceHash": "llm:e3ab0c49ae24a24e",
+      "summary": "북부 에티오피아 지역에서 교전과 드론 공습이 지속되는 가운데, 티그라이 난민들이 기아와 위험에 직면해 있으며 에티오피아와 수단 간의 갈등도 고조되고 있습니다.",
       "statusSuggestion": "ongoing",
       "destroyedFacilities": [],
       "timeline": [
         {
           "date": "2026-12-30",
-          "title": "수단 내 티그라이 난민들, 교전 확산 속에서 기아와 새로운 위험 직면",
+          "title": "수단의 티그라이 난민들, 교전 확산 속 굶주림과 위험 직면",
           "target": "난민",
-          "impact": "기아 및 위험 노출",
-          "district": "수단",
-          "severity": "medium",
+          "impact": "기아 및 위험 확산",
+          "district": "Sudan",
+          "severity": "high",
           "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9VUmR3aTJxMS1OS3ZZdUxUa1lmQTFvZ2tEYUtIXzZFXzJrSXJ0bWR3eTJTM2JqUDZWZHdBVm5TMktCWEpYRnc?oc=5",
           "sourceName": "Mereja",
           "originalTitle": "Tigrayan Refugees in Sudan Face Hunger and New Danger as Fighting Spreads",
           "similar": 2
         },
         {
-          "date": "2026-12-27",
-          "title": "TPLF, 세계식량계획에 수단 내 티그라이 난민을 위한 중단된 식량 지원 재개 촉구",
+          "date": "2026-12-30",
+          "title": "에티오피아 외무장관, 수단 군대의 TPLF 지원 중단 촉구",
           "target": "",
           "impact": "",
-          "severity": "low",
+          "severity": "medium",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQajJ6VkN2RjNvbnFoZGJ5bXItbDMzajdGSFM2aUQxZXZUQ2h2NmM2RWkteTVDajZDcU1PS0pvVm1fU29VTzBSRzI4UW9sUExXRF9oMjhSZmZETnllRDdSTmswSUpDcWN4S0xqZW52eHM5ZVlIX0FzNFM4NW1TLVl6M2R1UG5uRjY0RjdEenJWUzhSWGg1VUZmS20tVTlpTzBMZ2txaS1jTVZzemhkX0R6S1FBTzc1OFBh?oc=5",
+          "sourceName": "Addis Standard",
+          "originalTitle": "News: FM Gedion accuses Sudan’s army of seeking ‘interstate conflict’, urges end to support for TPLF",
+          "similar": 1
+        },
+        {
+          "date": "2026-12-27",
+          "title": "TPLF, WFP에 수단 내 티그라이 난민 식량 원조 재개 촉구",
+          "target": "난민",
+          "impact": "식량 원조 중단",
+          "district": "Sudan",
+          "severity": "medium",
           "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA1SG9WekwwSjNYSWpHMFgxUjVyT2N2U3FneW9fTUZqdTRNd1I5Z2V6OG9JMWRFbFNOS2ltRTdLVTJuSEN0Ymc?oc=5",
           "sourceName": "Mereja",
           "originalTitle": "TPLF Urges WFP to Restore Reported Suspended Food Aid to Tigrayan Refugees in Sudan",
           "similar": 1
         },
         {
-          "date": "2026-12-24",
-          "title": "티그라이군, 라마 인근 매복 공격 주장 및 TPLF의 기아 위협 경고",
+          "date": "2026-12-25",
+          "title": "메켈레, 북부 에티오피아 교전 및 드론 공습 속 야간 차량 통행금지 해제",
           "target": "",
           "impact": "",
-          "district": "Rama",
+          "district": "Mekelle",
           "severity": "medium",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeXpHcVl6ZkdiN25DZWNDaDdZbU9ZRm0xVVRpZHFHU3NqX3BSNXBqdTdpRzR4SEVBZzNMY1JUaVlnbEptTFduRURlNmFDMDlybTlSdVB1TkI4S29fYXh0MVJzZUtJcllpVlY0WU9rUVVMb0Jrc2ZVOWotN3dtQlVJWURfdXFTNlZhLTNoQW0tbVk2aXdXN1dCYnJrYTFFZ0FxUllhNzV3ZjlVeURqOVFBOGIwaVZrNWZkOVE?oc=5",
+          "sourceName": "Borkena",
+          "originalTitle": "Mekelle Lifts Nighttime Car Curfew as Fighting and Drone Strikes Persist Across Northern Ethiopia"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "라마 인근서 티그라이 세력 매복 주장 및 TPLF 기근 경고",
+          "target": "라마 인근",
+          "impact": "기근 경고",
+          "district": "Rama",
+          "severity": "high",
           "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1oaUNCanFBMTNFTEdQUGpCRTNwMGI5cHBOVHBDNk9Zbk91Z0hjVFNOUmhERVBHeDdaV0JRXzVvMzZqdFhYNWc?oc=5",
           "sourceName": "Mereja",
           "originalTitle": "Tigray Forces Claim Ambush Near Rama as TPLF Warns of Looming Famine"
         },
         {
-          "date": "2026-12-18",
-          "title": "휴먼라이츠워치, 티그라이 라마 지역 드론 공습으로 수수 수확 중이던 민간인 14명 사망 발표",
+          "date": "2026-12-17",
+          "title": "휴먼라이츠워치, 에티오피아 드론 공습으로 티그라이에서 14명 사망 발표",
           "target": "민간인",
           "impact": "민간인 14명 사망",
-          "district": "Rama",
+          "district": "Tigray",
           "severity": "high",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBpYmo4aXJqdUppRjJ4NW1pck9BaVp4bTRUaWs5WjZxa1JaWTl1RzctQ3VJXy1EMjV0aTNZTkZvd1RxZ1N0Vnc?oc=5",
-          "sourceName": "Mereja",
-          "originalTitle": "Rama drone strike in Tigray: HRW says 14 civilians killed gathering sorghum",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tdHFJSzk0VDh6SXo3QzRjYVQ0bktPTUJoaVZOSjUwWkc1UEhZLTlCNURxWnJBZWY2aE9FZkZfaFlBcjA4Sy11V0I2ZWE2akw3SUxqc3B4MmMtam5acDBqXzFXQ1lLdDhHZmpTdDFSWGFpYWhWTklYTlhR?oc=5",
+          "sourceName": "The Defense Post",
+          "originalTitle": "Human Rights Watch Says Apparent Ethiopian Drone Strike Killed 14 in Tigray",
           "similar": 2
         }
       ]
